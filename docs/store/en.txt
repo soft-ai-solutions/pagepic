@@ -8,4 +8,4 @@ Pagepic takes a picture of a web page in one click: the whole page from top to b
 
 Private by design: no account, no upload, no tracking, no network requests. Your pictures stay on your computer and are deleted when you close their tab.
 
-Pagepic can only see the tab you are on, and only after you press its icon or a shortcut. Browsers do not allow pictures of their own pages, such as settings and extension stores.
+Pagepic can only see the tab you are on, and only after you press its icon or a shortcut. Browsers protect their own pages, such as settings and extension stores: there a picture can show the visible part at most.

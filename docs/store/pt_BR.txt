@@ -8,4 +8,4 @@ O Pagepic captura uma página da web com um clique: a página inteira de cima a 
 
 Privado desde o início: sem conta, sem envio, sem rastreamento, sem solicitações de rede. Suas imagens ficam no seu computador e são excluídas quando você fecha a guia delas.
 
-O Pagepic só vê a guia em que você está, e somente depois que você clica no ícone ou usa um atalho. Os navegadores não permitem capturar as próprias páginas, como as configurações e a loja de extensões.
+O Pagepic só vê a guia em que você está, e somente depois que você clica no ícone ou usa um atalho. Os navegadores protegem as próprias páginas, como as configurações e a loja de extensões: nelas dá para capturar, no máximo, a parte visível.

@@ -176,6 +176,7 @@ function showSize() {
   $("#size").textContent = t("pictureSize", plan.width, plan.height);
   const notes = [
     record.truncated ? t("noteTruncated") : "",
+    record.isProtected ? t("noteProtected") : "",
     isReduced(plan, painter.pixelRatio) ? t("noteReduced") : "",
   ].filter(Boolean);
   $("#note").textContent = notes.join(" ");
@@ -935,9 +936,12 @@ async function open() {
   wire();
   layOut();
   showSize();
-  setTool("select");
+  // An area of a page that cannot be drawn on is cut out here.
+  setTool(record.wantsCrop && !kept ? "crop" : "select");
   refresh();
-  $("#copy").focus({ focusVisible: false });
+  if (tool === "select") {
+    $("#copy").focus({ focusVisible: false });
+  }
 }
 
 void open().catch(showMissing);

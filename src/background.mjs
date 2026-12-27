@@ -1,6 +1,7 @@
 // Takes the pictures. It runs in the background, so the small window can close
 // and the page keeps its full size and focus while it is photographed.
 import {
+  CaptureError,
   captureFullPage,
   captureVisibleArea,
   dataUrlToBlob,
@@ -86,7 +87,7 @@ async function takeError(tabId) {
 }
 
 /** Puts the picture on the shelf and opens it next to the page it shows. */
-async function openEditor(tab, { picture, crop = null, truncated = false }) {
+async function openEditor(tab, { picture, crop = null, truncated = false, isProtected = false, wantsCrop = false }) {
   const id = createPictureId();
   const record = {
     id,
@@ -96,6 +97,8 @@ async function openEditor(tab, { picture, crop = null, truncated = false }) {
     picture: { ...picture, shots: picture.shots.map((shot) => (typeof shot === "string" ? dataUrlToBlob(shot) : shot)) },
     crop,
     truncated,
+    isProtected,
+    wantsCrop,
   };
   if (isApart(tab)) {
     held.set(id, { tabId: null, record });
@@ -157,13 +160,25 @@ function photographPage(tab) {
   });
 }
 
+/**
+ * Some pages are closed to extensions (settings, extension stores). They cannot be
+ * scrolled or drawn on, but the browser still gives what is on the screen: the
+ * editor then says so, or opens with the box for cutting out the area.
+ */
+async function photographProtected(tab, error, how) {
+  if (errorCode(error) !== "restricted") {
+    throw error;
+  }
+  await openEditor(tab, { picture: await photographScreen(tab), ...how });
+}
+
 async function start(mode, tab) {
   if (running) {
     return;
   }
   void clearError(tab.id); // not awaited: a second press must find `running` set
   if (mode === "full") {
-    await photographPage(tab);
+    await photographPage(tab).catch((error) => photographProtected(tab, error, { isProtected: true }));
   } else if (mode === "visible") {
     // An area selector left open must not be in the picture. A page that cannot
     // be reached has none.
@@ -176,9 +191,7 @@ async function start(mode, tab) {
         func: pagePickArea,
         args: [{ hint: i18n.getMessage("areaHint"), dir: i18n.getMessage("@@bidi_dir") }],
       })
-      .catch((error) => {
-        throw Object.assign(new Error("restricted", { cause: error }), { code: "restricted" });
-      });
+      .catch((error) => photographProtected(tab, new CaptureError("restricted", error), { wantsCrop: true }));
   }
 }
 

@@ -8,4 +8,4 @@ Pagepic cattura una pagina web con un clic: la pagina intera dall’alto in bass
 
 Privata per scelta: nessun account, nessun caricamento, nessun tracciamento, nessuna richiesta di rete. Le tue immagini restano sul tuo computer e vengono eliminate quando chiudi la loro scheda.
 
-Pagepic vede solo la scheda in cui ti trovi, e solo dopo che premi la sua icona o una scorciatoia. I browser non permettono di catturare le proprie pagine, come le impostazioni o lo store delle estensioni.
+Pagepic vede solo la scheda in cui ti trovi, e solo dopo che premi la sua icona o una scorciatoia. I browser proteggono le proprie pagine, come le impostazioni o lo store delle estensioni: lì si può catturare al massimo la parte visibile.

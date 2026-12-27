@@ -8,4 +8,4 @@ Pagepic captura una página web con un clic: la página completa de arriba abajo
 
 Privada por diseño: sin cuenta, sin subir nada, sin rastreo y sin peticiones de red. Tus imágenes se quedan en tu ordenador y se borran al cerrar su pestaña.
 
-Pagepic solo ve la pestaña en la que estás, y solo cuando pulsas su icono o un atajo. Los navegadores no permiten capturar sus propias páginas, como los ajustes o la tienda de extensiones.
+Pagepic solo ve la pestaña en la que estás, y solo cuando pulsas su icono o un atajo. Los navegadores protegen sus propias páginas, como los ajustes o la tienda de extensiones: ahí se puede capturar, como máximo, la parte visible.

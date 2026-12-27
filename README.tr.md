@@ -23,7 +23,7 @@ Klavye: `Alt+Shift+P` Pagepic'i açar, `Alt+Shift+1` tüm sayfayı, `Alt+Shift+2
 
 ## Bilmeniz gereken sınırlar
 
-- Tarayıcılar kendi sayfalarının (ayarlar, eklenti mağazası, yeni sekme) görüntüsünün alınmasına hiçbir eklentide izin vermez. Pagepic bunu size söyler.
+- Tarayıcılar bazı sayfaları bütün eklentilere kapatır: kendi ayarları ve eklenti mağazaları. Pagepic orada gördüğünüz kısmın görüntüsünü alır, düzenleyici de neden bütün sayfa olmadığını söyler.
 - 60.000 pikselden uzun sayfaların bu noktaya kadar olan bölümü alınır ve düzenleyici bunu bildirir.
 - Çok uzun sayfalar PNG ve JPG'de küçültülür, çünkü tarayıcılar tek bir resmin boyunu sınırlar. PDF net kalır.
 - Görüntü hazır olana kadar o sekmede kalın: tarayıcı yalnız öndeki sekmenin görüntüsünü alabilir.
