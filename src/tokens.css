@@ -55,6 +55,16 @@
   }
 }
 
+/* Korean and Japanese lines end between words, not inside one. */
+:lang(ko) {
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+
+:lang(ja) {
+  word-break: auto-phrase;
+}
+
 *,
 *::before,
 *::after {
