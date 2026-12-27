@@ -1,5 +1,5 @@
 // The editor as a user works with it: mouse, keyboard, clipboard and files.
-import { BANDS, expect, messagesOf, msg, page, readPicture, save, test } from "./fixtures.mjs";
+import { BANDS, LOCALES, expect, messagesOf, msg, page, readPicture, save, test } from "./fixtures.mjs";
 
 const PLAIN = page("body{background:rgb(240,240,240);height:600px}", "<body>");
 // Tall enough for every point below: nothing lies under a bar or next to the edge where a drag scrolls on.
@@ -348,6 +348,35 @@ test("every control has a name, and the tools can be reached with the arrow keys
   await expect(editor.locator("body")).toHaveAttribute("data-tool", "crop");
   await editor.keyboard.press("Escape");
   await expect(editor.locator("body")).toHaveAttribute("data-tool", "select");
+});
+
+test("no word of the tools is broken in two, in any language", async ({ openSite, take }) => {
+  const { editor } = await take(await openSite(PLAIN), "visible");
+  expect(LOCALES.length).toBe(12);
+  const texts = Object.fromEntries(LOCALES.map((locale) => [locale, messagesOf(locale)]));
+  // A word that does not fit proves that the measuring works.
+  texts.control = { ...texts.de, toolCrop: { message: "Zuschneiden" } };
+  const measure = () => editor.evaluate((all) => {
+    const found = [];
+    for (const [locale, words] of Object.entries(all)) {
+      document.documentElement.lang = locale.replace("_", "-");
+      for (const label of document.querySelectorAll("#tools [data-i18n]")) {
+        label.textContent = words[label.dataset.i18n].message;
+        const range = document.createRange();
+        range.selectNodeContents(label);
+        const lines = new Set([...range.getClientRects()].map((box) => Math.round(box.top))).size;
+        const isWide = range.getBoundingClientRect().width > label.closest("button").clientWidth;
+        if (lines > 1 || isWide) {
+          found.push(`${locale} ${label.textContent}`);
+        }
+      }
+    }
+    return found;
+  }, texts);
+  await makeRoom(editor);
+  expect(await measure(), "tools at the side").toEqual(["control Zuschneiden"]);
+  await editor.setViewportSize({ width: 360, height: 640 });
+  expect((await measure()).filter((word) => !word.startsWith("control")), "tools at the bottom of a narrow window").toEqual([]);
 });
 
 test.describe("in Arabic", () => {

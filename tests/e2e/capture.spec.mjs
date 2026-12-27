@@ -40,6 +40,19 @@ test("a long page is photographed once, without repeated bars, and put back", as
   await expect(editor).toHaveTitle("Capture me · Pagepic");
 });
 
+test("a page that runs from right to left is photographed whole", async ({ openSite, take }) => {
+  const site = await openSite(
+    page("html{direction:rtl} aside{position:absolute;inset-inline-start:0;top:0;width:60px;height:60px;background:rgb(255,0,0)}", `<body data-bands="25"><aside></aside>`, BANDS),
+  );
+  const { editor } = await take(site, "full");
+  const { bytes } = await save(editor, "png");
+  const width = await site.evaluate(() => document.documentElement.clientWidth);
+  const rows = Array.from({ length: 25 }, (_, n) => n * 100 + 80);
+  const picture = await readPicture(editor, bytes, [[width - 20, 20], [20, 20], ...rows.map((y) => [400, y])]);
+  expect([picture.width, picture.height]).toEqual([width, 2500]);
+  expect(picture.colors).toEqual(["255,0,0", "0,100,200", ...rows.map((_, n) => `${n},100,200`)]);
+});
+
 test("an app that scrolls inside a box is photographed with its frame around it", async ({ openSite, take }) => {
   const site = await openSite(
     page(

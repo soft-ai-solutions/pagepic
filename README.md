@@ -6,6 +6,8 @@ Works in **Chrome, Edge, Brave and other Chromium browsers (121+)** and **Firefo
 
 [Türkçe README](README.tr.md)
 
+![Pagepic: the whole page in one picture, with the small window and its three choices](docs/media/pagepic-en.webp)
+
 ## What it does
 
 | | |

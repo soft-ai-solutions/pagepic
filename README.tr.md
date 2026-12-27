@@ -6,6 +6,8 @@ Bir web sayfasının tamamının, gördüğünüz bölümün ya da seçtiğiniz 
 
 [English README](README.md)
 
+![Pagepic: bütün sayfa tek görüntüde, yanında üç seçenekli küçük pencere](docs/media/pagepic-tr.webp)
+
 ## Neler yapar
 
 | | |

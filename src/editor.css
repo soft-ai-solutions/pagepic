@@ -153,7 +153,12 @@ h1 {
   }
 }
 
-/* The outcome shows on the button that was pressed: colour, icon and word. */
+/* The outcome shows on the button that was pressed: colour, icon and word, all at once. */
+.action.is-success,
+.action.is-error {
+  transition: none;
+}
+
 .action.is-success {
   border-color: transparent;
   color: var(--success-text);

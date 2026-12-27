@@ -9,6 +9,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 export const EXTENSION_DIR = path.join(ROOT, "dist/e2e-chromium");
 export const messagesOf = (locale) =>
   JSON.parse(fs.readFileSync(path.join(ROOT, `src/_locales/${locale}/messages.json`), "utf8"));
+export const LOCALES = fs.readdirSync(path.join(ROOT, "src/_locales")).filter((name) => !name.startsWith("."));
 const MESSAGES = messagesOf("en");
 export const msg = (key, ...values) =>
   MESSAGES[key].message.replace(/\$(\d)/g, (_, n) => String(values[n - 1]));
