@@ -39,3 +39,18 @@ key.properties
 keystore.properties
 *.tfstate
 *.tfstate.*
+
+# Baseline ignores (workspace new-repo bootstrap)
+*.log
+blob-report/
+.wrangler/
+.turbo/
+.next/
+.expo/
+.tmp/
+__pycache__/
+.venv/
+*.apk
+*.aab
+*.ipa
+builds/is.noindex/
