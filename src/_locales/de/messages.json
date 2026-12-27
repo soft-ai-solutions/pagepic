@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: Screenshot der ganzen Seite"
+  },
+  "extDescription": {
+    "message": "Screenshot der ganzen Webseite, des sichtbaren Teils oder eines Bereichs. Markieren, kopieren, als PNG, JPG oder PDF speichern."
+  },
+  "commandFull": {
+    "message": "Ganze Seite aufnehmen"
+  },
+  "commandVisible": {
+    "message": "Sichtbaren Teil aufnehmen"
+  },
+  "commandArea": {
+    "message": "Bereich auswählen und aufnehmen"
+  },
+  "modeFull": {
+    "message": "Ganze Seite"
+  },
+  "modeFullHint": {
+    "message": "Von oben bis unten, scrollt von selbst"
+  },
+  "modeVisible": {
+    "message": "Sichtbarer Teil"
+  },
+  "modeVisibleHint": {
+    "message": "Genau das, was Sie gerade sehen"
+  },
+  "modeArea": {
+    "message": "Bereich auswählen"
+  },
+  "modeAreaHint": {
+    "message": "Ziehen Sie einen Rahmen auf der Seite"
+  },
+  "working": {
+    "message": "Aufnahme läuft"
+  },
+  "workingHint": {
+    "message": "Bleiben Sie bis zum Ende in diesem Tab."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "promise": {
+    "message": "Ihre Bilder bleiben auf diesem Computer."
+  },
+  "errorRestricted": {
+    "message": "Der Browser erlaubt auf dieser Seite keine Aufnahmen. Öffnen Sie eine normale Website und versuchen Sie es noch einmal."
+  },
+  "errorChanged": {
+    "message": "Die Seite oder der Tab hat gewechselt, bevor das Bild fertig war. Bleiben Sie auf der Seite und versuchen Sie es noch einmal."
+  },
+  "errorZoomed": {
+    "message": "Die Seite ist mit zwei Fingern vergrößert. Stellen Sie die normale Größe wieder her und versuchen Sie es noch einmal."
+  },
+  "errorFailed": {
+    "message": "Die Aufnahme hat nicht geklappt. Laden Sie die Seite neu und versuchen Sie es noch einmal."
+  },
+  "areaHint": {
+    "message": "Ziehen Sie über den gewünschten Teil. Enter nimmt alles Sichtbare auf, Esc bricht ab."
+  },
+  "opening": {
+    "message": "Ihr Bild wird geöffnet"
+  },
+  "missing": {
+    "message": "Dieses Bild ist nicht mehr da"
+  },
+  "missingHint": {
+    "message": "Ein Bild wird gelöscht, wenn Sie seinen Tab schließen. Mit dem Pagepic-Symbol neben der Adressleiste machen Sie ein neues."
+  },
+  "untitled": {
+    "message": "Seite ohne Titel"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "copiedLong": {
+    "message": "Kopiert. Sie können das Bild jetzt überall einfügen."
+  },
+  "copyFailed": {
+    "message": "Nicht kopiert"
+  },
+  "copyFailedLong": {
+    "message": "Das Bild konnte nicht kopiert werden. Speichern Sie es stattdessen als PNG."
+  },
+  "save": {
+    "message": "Speichern als"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "savedLong": {
+    "message": "Ihr Browser speichert die Datei: $1"
+  },
+  "saveFailed": {
+    "message": "Nicht gespeichert"
+  },
+  "saveFailedLong": {
+    "message": "Das Bild konnte nicht gespeichert werden. Versuchen Sie es noch einmal oder wählen Sie ein anderes Format."
+  },
+  "tools": {
+    "message": "Werkzeuge"
+  },
+  "toolMove": {
+    "message": "Bewegen"
+  },
+  "toolCrop": {
+    "message": "Zuschneiden"
+  },
+  "toolArrow": {
+    "message": "Pfeil"
+  },
+  "toolBox": {
+    "message": "Rahmen"
+  },
+  "toolPen": {
+    "message": "Stift"
+  },
+  "toolHighlight": {
+    "message": "Markieren"
+  },
+  "toolText": {
+    "message": "Text"
+  },
+  "toolHide": {
+    "message": "Verbergen"
+  },
+  "hintMove": {
+    "message": "Klicken Sie auf eine Markierung, um sie zu bewegen, zu ändern oder zu löschen."
+  },
+  "hintCrop": {
+    "message": "Ziehen Sie an den Rändern oder ziehen Sie einen neuen Rahmen um den Teil, der bleiben soll."
+  },
+  "hintArrow": {
+    "message": "Ziehen Sie vom Anfang des Pfeils bis zur Spitze."
+  },
+  "hintBox": {
+    "message": "Ziehen Sie einen Rahmen auf dem Bild."
+  },
+  "hintPen": {
+    "message": "Zeichnen Sie auf dem Bild."
+  },
+  "hintText": {
+    "message": "Klicken Sie dorthin, wo der Text beginnen soll."
+  },
+  "hintHide": {
+    "message": "Ziehen Sie über das, was niemand sehen soll. Es wird aus der Kopie und der Datei entfernt."
+  },
+  "options": {
+    "message": "Optionen"
+  },
+  "color": {
+    "message": "Farbe"
+  },
+  "thickness": {
+    "message": "Stärke"
+  },
+  "color_red": {
+    "message": "Rot"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_yellow": {
+    "message": "Gelb"
+  },
+  "color_green": {
+    "message": "Grün"
+  },
+  "color_blue": {
+    "message": "Blau"
+  },
+  "color_black": {
+    "message": "Schwarz"
+  },
+  "color_white": {
+    "message": "Weiß"
+  },
+  "size_thin": {
+    "message": "Dünn"
+  },
+  "size_medium": {
+    "message": "Mittel"
+  },
+  "size_thick": {
+    "message": "Dick"
+  },
+  "deleteMark": {
+    "message": "Löschen"
+  },
+  "cropApply": {
+    "message": "Zuschneiden"
+  },
+  "undo": {
+    "message": "Rückgängig"
+  },
+  "redo": {
+    "message": "Wiederholen"
+  },
+  "textPlaceholder": {
+    "message": "Hier schreiben"
+  },
+  "zoom": {
+    "message": "Zoom"
+  },
+  "zoomIn": {
+    "message": "Vergrößern"
+  },
+  "zoomOut": {
+    "message": "Verkleinern"
+  },
+  "zoomFit": {
+    "message": "An das Fenster anpassen"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 Pixel"
+  },
+  "noteTruncated": {
+    "message": "Diese Seite ist sehr lang. Das Bild zeigt ihren ersten Teil."
+  },
+  "noteReduced": {
+    "message": "Diese Seite ist sehr lang, deshalb sind PNG und JPG kleiner als auf dem Bildschirm. In der PDF bleibt alles scharf."
+  }
+}

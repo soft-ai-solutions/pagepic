@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: скриншот всей страницы"
+  },
+  "extDescription": {
+    "message": "Снимок всей страницы, видимой части или области. Добавьте пометки, скопируйте, сохраните в PNG, JPG или PDF. Без отправки в сеть."
+  },
+  "commandFull": {
+    "message": "Снять всю страницу"
+  },
+  "commandVisible": {
+    "message": "Снять видимую часть"
+  },
+  "commandArea": {
+    "message": "Выделить область и снять её"
+  },
+  "modeFull": {
+    "message": "Вся страница"
+  },
+  "modeFullHint": {
+    "message": "Сверху донизу, прокрутка сама"
+  },
+  "modeVisible": {
+    "message": "Видимая часть"
+  },
+  "modeVisibleHint": {
+    "message": "Ровно то, что вы сейчас видите"
+  },
+  "modeArea": {
+    "message": "Выделить область"
+  },
+  "modeAreaHint": {
+    "message": "Растяните рамку на странице"
+  },
+  "working": {
+    "message": "Делаем снимок"
+  },
+  "workingHint": {
+    "message": "Не уходите с этой вкладки, пока снимок не готов."
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "promise": {
+    "message": "Ваши снимки остаются на этом компьютере."
+  },
+  "errorRestricted": {
+    "message": "Браузер не разрешает снимать эту страницу. Откройте обычный сайт и попробуйте ещё раз."
+  },
+  "errorChanged": {
+    "message": "Страница или вкладка сменилась раньше, чем снимок был готов. Оставайтесь на странице и попробуйте ещё раз."
+  },
+  "errorZoomed": {
+    "message": "Страница увеличена двумя пальцами. Верните её к обычному размеру и попробуйте ещё раз."
+  },
+  "errorFailed": {
+    "message": "Не удалось сделать снимок. Обновите страницу и попробуйте ещё раз."
+  },
+  "areaHint": {
+    "message": "Выделите нужную часть мышью. Enter снимет всё, что видно, Esc отменит."
+  },
+  "opening": {
+    "message": "Открываем ваш снимок"
+  },
+  "missing": {
+    "message": "Этого снимка здесь больше нет"
+  },
+  "missingHint": {
+    "message": "Снимок удаляется, когда вы закрываете его вкладку. Сделайте новый: значок Pagepic рядом с адресной строкой."
+  },
+  "untitled": {
+    "message": "Страница без названия"
+  },
+  "copy": {
+    "message": "Копировать"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "copiedLong": {
+    "message": "Скопировано. Вставьте снимок куда угодно."
+  },
+  "copyFailed": {
+    "message": "Не скопировано"
+  },
+  "copyFailedLong": {
+    "message": "Не удалось скопировать снимок. Сохраните его в PNG."
+  },
+  "save": {
+    "message": "Сохранить как"
+  },
+  "saved": {
+    "message": "Сохранено"
+  },
+  "savedLong": {
+    "message": "Браузер сохраняет файл: $1"
+  },
+  "saveFailed": {
+    "message": "Не сохранено"
+  },
+  "saveFailedLong": {
+    "message": "Не удалось сохранить снимок. Попробуйте ещё раз или выберите другой формат."
+  },
+  "tools": {
+    "message": "Инструменты"
+  },
+  "toolMove": {
+    "message": "Двигать"
+  },
+  "toolCrop": {
+    "message": "Обрезать"
+  },
+  "toolArrow": {
+    "message": "Стрелка"
+  },
+  "toolBox": {
+    "message": "Рамка"
+  },
+  "toolPen": {
+    "message": "Перо"
+  },
+  "toolHighlight": {
+    "message": "Маркер"
+  },
+  "toolText": {
+    "message": "Текст"
+  },
+  "toolHide": {
+    "message": "Скрыть"
+  },
+  "hintMove": {
+    "message": "Нажмите на пометку, чтобы передвинуть, изменить или удалить её."
+  },
+  "hintCrop": {
+    "message": "Потяните за края или растяните новую рамку вокруг нужной части."
+  },
+  "hintArrow": {
+    "message": "Ведите от начала стрелки к её острию."
+  },
+  "hintBox": {
+    "message": "Растяните рамку на снимке."
+  },
+  "hintPen": {
+    "message": "Рисуйте прямо на снимке."
+  },
+  "hintText": {
+    "message": "Нажмите там, где должен начаться текст."
+  },
+  "hintHide": {
+    "message": "Закройте то, чего никто не должен видеть. Это убирается из копии и из файла."
+  },
+  "options": {
+    "message": "Параметры"
+  },
+  "color": {
+    "message": "Цвет"
+  },
+  "thickness": {
+    "message": "Толщина"
+  },
+  "color_red": {
+    "message": "Красный"
+  },
+  "color_orange": {
+    "message": "Оранжевый"
+  },
+  "color_yellow": {
+    "message": "Жёлтый"
+  },
+  "color_green": {
+    "message": "Зелёный"
+  },
+  "color_blue": {
+    "message": "Синий"
+  },
+  "color_black": {
+    "message": "Чёрный"
+  },
+  "color_white": {
+    "message": "Белый"
+  },
+  "size_thin": {
+    "message": "Тонкая"
+  },
+  "size_medium": {
+    "message": "Средняя"
+  },
+  "size_thick": {
+    "message": "Толстая"
+  },
+  "deleteMark": {
+    "message": "Удалить"
+  },
+  "cropApply": {
+    "message": "Обрезать"
+  },
+  "undo": {
+    "message": "Отменить действие"
+  },
+  "redo": {
+    "message": "Повторить"
+  },
+  "textPlaceholder": {
+    "message": "Пишите здесь"
+  },
+  "zoom": {
+    "message": "Масштаб"
+  },
+  "zoomIn": {
+    "message": "Увеличить"
+  },
+  "zoomOut": {
+    "message": "Уменьшить"
+  },
+  "zoomFit": {
+    "message": "По размеру окна"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 пикселей"
+  },
+  "noteTruncated": {
+    "message": "Страница очень длинная. На снимке её первая часть."
+  },
+  "noteReduced": {
+    "message": "Страница очень длинная, поэтому PNG и JPG мельче, чем на экране. В PDF всё остаётся чётким."
+  }
+}

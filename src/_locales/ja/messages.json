@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: ページ全体のスクリーンショット"
+  },
+  "extDescription": {
+    "message": "ウェブページ全体、表示中の部分、選んだ範囲を撮影。書き込み、コピー、PNG・JPG・PDFでの保存ができます。アップロードはしません。"
+  },
+  "commandFull": {
+    "message": "ページ全体を撮影"
+  },
+  "commandVisible": {
+    "message": "表示中の部分を撮影"
+  },
+  "commandArea": {
+    "message": "範囲を選んで撮影"
+  },
+  "modeFull": {
+    "message": "ページ全体"
+  },
+  "modeFullHint": {
+    "message": "上から下まで自動でスクロール"
+  },
+  "modeVisible": {
+    "message": "表示中の部分"
+  },
+  "modeVisibleHint": {
+    "message": "今見えている画面をそのまま"
+  },
+  "modeArea": {
+    "message": "範囲を選ぶ"
+  },
+  "modeAreaHint": {
+    "message": "ページの上で枠をドラッグ"
+  },
+  "working": {
+    "message": "撮影しています"
+  },
+  "workingHint": {
+    "message": "終わるまでこのタブを開いておいてください。"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "promise": {
+    "message": "画像はこのパソコンの中だけに残ります。"
+  },
+  "errorRestricted": {
+    "message": "このページはブラウザの制限で撮影できません。普通のウェブサイトを開いて、もう一度お試しください。"
+  },
+  "errorChanged": {
+    "message": "撮影が終わる前にページかタブが切り替わりました。ページを開いたまま、もう一度お試しください。"
+  },
+  "errorZoomed": {
+    "message": "2本指の操作でページが拡大されています。元の大きさに戻して、もう一度お試しください。"
+  },
+  "errorFailed": {
+    "message": "撮影できませんでした。ページを再読み込みして、もう一度お試しください。"
+  },
+  "areaHint": {
+    "message": "撮りたい部分をドラッグしてください。Enterで表示中のすべてを撮影、Escでキャンセルします。"
+  },
+  "opening": {
+    "message": "画像を開いています"
+  },
+  "missing": {
+    "message": "この画像はもうありません"
+  },
+  "missingHint": {
+    "message": "画像はタブを閉じると削除されます。アドレスバーの横にあるPagepicのアイコンから、もう一度撮影してください。"
+  },
+  "untitled": {
+    "message": "無題のページ"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "copiedLong": {
+    "message": "コピーしました。好きな場所に貼り付けてください。"
+  },
+  "copyFailed": {
+    "message": "コピー失敗"
+  },
+  "copyFailedLong": {
+    "message": "画像をコピーできませんでした。代わりにPNGで保存してください。"
+  },
+  "save": {
+    "message": "保存形式"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "savedLong": {
+    "message": "ブラウザーがファイルを保存しています: $1"
+  },
+  "saveFailed": {
+    "message": "保存失敗"
+  },
+  "saveFailedLong": {
+    "message": "画像を保存できませんでした。もう一度試すか、別の形式を選んでください。"
+  },
+  "tools": {
+    "message": "ツール"
+  },
+  "toolMove": {
+    "message": "移動"
+  },
+  "toolCrop": {
+    "message": "切り抜き"
+  },
+  "toolArrow": {
+    "message": "矢印"
+  },
+  "toolBox": {
+    "message": "枠"
+  },
+  "toolPen": {
+    "message": "ペン"
+  },
+  "toolHighlight": {
+    "message": "マーカー"
+  },
+  "toolText": {
+    "message": "文字"
+  },
+  "toolHide": {
+    "message": "隠す"
+  },
+  "hintMove": {
+    "message": "書き込みをクリックすると、移動、変更、削除ができます。"
+  },
+  "hintCrop": {
+    "message": "端をドラッグするか、残したい部分を新しい枠で囲んでください。"
+  },
+  "hintArrow": {
+    "message": "矢印の始点から先端までドラッグしてください。"
+  },
+  "hintBox": {
+    "message": "画像の上で枠をドラッグしてください。"
+  },
+  "hintPen": {
+    "message": "画像の上に描いてください。"
+  },
+  "hintText": {
+    "message": "文字を始めたい場所をクリックしてください。"
+  },
+  "hintHide": {
+    "message": "見られたくない部分をドラッグしてください。コピーとファイルから完全に消えます。"
+  },
+  "options": {
+    "message": "オプション"
+  },
+  "color": {
+    "message": "色"
+  },
+  "thickness": {
+    "message": "太さ"
+  },
+  "color_red": {
+    "message": "赤"
+  },
+  "color_orange": {
+    "message": "オレンジ"
+  },
+  "color_yellow": {
+    "message": "黄"
+  },
+  "color_green": {
+    "message": "緑"
+  },
+  "color_blue": {
+    "message": "青"
+  },
+  "color_black": {
+    "message": "黒"
+  },
+  "color_white": {
+    "message": "白"
+  },
+  "size_thin": {
+    "message": "細い"
+  },
+  "size_medium": {
+    "message": "普通"
+  },
+  "size_thick": {
+    "message": "太い"
+  },
+  "deleteMark": {
+    "message": "削除"
+  },
+  "cropApply": {
+    "message": "切り抜く"
+  },
+  "undo": {
+    "message": "元に戻す"
+  },
+  "redo": {
+    "message": "やり直す"
+  },
+  "textPlaceholder": {
+    "message": "ここに入力"
+  },
+  "zoom": {
+    "message": "拡大率"
+  },
+  "zoomIn": {
+    "message": "拡大"
+  },
+  "zoomOut": {
+    "message": "縮小"
+  },
+  "zoomFit": {
+    "message": "ウィンドウに合わせる"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 ピクセル"
+  },
+  "noteTruncated": {
+    "message": "とても長いページのため、画像には最初の部分だけが入っています。"
+  },
+  "noteReduced": {
+    "message": "とても長いページのため、PNGとJPGは画面より小さくなります。PDFならすべて鮮明です。"
+  }
+}

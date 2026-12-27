@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: screenshot a pagina intera"
+  },
+  "extDescription": {
+    "message": "Cattura un'intera pagina web, la parte visibile o un'area. Annota, copia, salva in PNG, JPG o PDF. Nulla viene caricato online."
+  },
+  "commandFull": {
+    "message": "Cattura tutta la pagina"
+  },
+  "commandVisible": {
+    "message": "Cattura la parte visibile"
+  },
+  "commandArea": {
+    "message": "Seleziona un'area e catturala"
+  },
+  "modeFull": {
+    "message": "Tutta la pagina"
+  },
+  "modeFullHint": {
+    "message": "Dall'inizio alla fine, scorre da sola"
+  },
+  "modeVisible": {
+    "message": "Parte visibile"
+  },
+  "modeVisibleHint": {
+    "message": "Esattamente ciò che vedi ora"
+  },
+  "modeArea": {
+    "message": "Seleziona un'area"
+  },
+  "modeAreaHint": {
+    "message": "Traccia un riquadro sulla pagina"
+  },
+  "working": {
+    "message": "Cattura in corso"
+  },
+  "workingHint": {
+    "message": "Resta in questa scheda fino alla fine."
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "promise": {
+    "message": "Le tue immagini restano su questo computer."
+  },
+  "errorRestricted": {
+    "message": "Il browser non permette di catturare questa pagina. Apri un normale sito web e riprova."
+  },
+  "errorChanged": {
+    "message": "La pagina o la scheda è cambiata prima che l'immagine fosse pronta. Resta sulla pagina e riprova."
+  },
+  "errorZoomed": {
+    "message": "La pagina è ingrandita con due dita. Riportala alla dimensione normale e riprova."
+  },
+  "errorFailed": {
+    "message": "Non è stato possibile catturare la pagina. Ricaricala e riprova."
+  },
+  "areaHint": {
+    "message": "Trascina sulla parte che ti serve. Invio cattura tutto ciò che vedi, Esc annulla."
+  },
+  "opening": {
+    "message": "Apertura dell'immagine"
+  },
+  "missing": {
+    "message": "Questa immagine non c'è più"
+  },
+  "missingHint": {
+    "message": "Un'immagine viene eliminata quando chiudi la sua scheda. Creane un'altra con l'icona di Pagepic accanto alla barra degli indirizzi."
+  },
+  "untitled": {
+    "message": "Pagina senza titolo"
+  },
+  "copy": {
+    "message": "Copia"
+  },
+  "copied": {
+    "message": "Copiata"
+  },
+  "copiedLong": {
+    "message": "Copiata. Incollala dove vuoi."
+  },
+  "copyFailed": {
+    "message": "Non copiata"
+  },
+  "copyFailedLong": {
+    "message": "Non è stato possibile copiare l'immagine. Salvala come PNG."
+  },
+  "save": {
+    "message": "Salva come"
+  },
+  "saved": {
+    "message": "Salvata"
+  },
+  "savedLong": {
+    "message": "Il browser sta salvando il file: $1"
+  },
+  "saveFailed": {
+    "message": "Non salvata"
+  },
+  "saveFailedLong": {
+    "message": "Non è stato possibile salvare l'immagine. Riprova o scegli un altro formato."
+  },
+  "tools": {
+    "message": "Strumenti"
+  },
+  "toolMove": {
+    "message": "Sposta"
+  },
+  "toolCrop": {
+    "message": "Ritaglia"
+  },
+  "toolArrow": {
+    "message": "Freccia"
+  },
+  "toolBox": {
+    "message": "Riquadro"
+  },
+  "toolPen": {
+    "message": "Matita"
+  },
+  "toolHighlight": {
+    "message": "Evidenzia"
+  },
+  "toolText": {
+    "message": "Testo"
+  },
+  "toolHide": {
+    "message": "Nascondi"
+  },
+  "hintMove": {
+    "message": "Fai clic su un segno per spostarlo, modificarlo o eliminarlo."
+  },
+  "hintCrop": {
+    "message": "Trascina i bordi o traccia un nuovo riquadro intorno alla parte da tenere."
+  },
+  "hintArrow": {
+    "message": "Trascina dall'inizio della freccia fino alla punta."
+  },
+  "hintBox": {
+    "message": "Traccia un riquadro sull'immagine."
+  },
+  "hintPen": {
+    "message": "Disegna sull'immagine."
+  },
+  "hintText": {
+    "message": "Fai clic dove deve iniziare il testo."
+  },
+  "hintHide": {
+    "message": "Trascina su ciò che nessuno deve vedere. Viene tolto dalla copia e dal file."
+  },
+  "options": {
+    "message": "Opzioni"
+  },
+  "color": {
+    "message": "Colore"
+  },
+  "thickness": {
+    "message": "Spessore"
+  },
+  "color_red": {
+    "message": "Rosso"
+  },
+  "color_orange": {
+    "message": "Arancione"
+  },
+  "color_yellow": {
+    "message": "Giallo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_blue": {
+    "message": "Blu"
+  },
+  "color_black": {
+    "message": "Nero"
+  },
+  "color_white": {
+    "message": "Bianco"
+  },
+  "size_thin": {
+    "message": "Sottile"
+  },
+  "size_medium": {
+    "message": "Medio"
+  },
+  "size_thick": {
+    "message": "Spesso"
+  },
+  "deleteMark": {
+    "message": "Elimina"
+  },
+  "cropApply": {
+    "message": "Ritaglia"
+  },
+  "undo": {
+    "message": "Annulla modifica"
+  },
+  "redo": {
+    "message": "Ripeti"
+  },
+  "textPlaceholder": {
+    "message": "Scrivi qui"
+  },
+  "zoom": {
+    "message": "Zoom"
+  },
+  "zoomIn": {
+    "message": "Ingrandisci"
+  },
+  "zoomOut": {
+    "message": "Riduci"
+  },
+  "zoomFit": {
+    "message": "Adatta alla finestra"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 pixel"
+  },
+  "noteTruncated": {
+    "message": "Questa pagina è molto lunga. L'immagine ne mostra la prima parte."
+  },
+  "noteReduced": {
+    "message": "Questa pagina è molto lunga, quindi PNG e JPG sono più piccoli che sullo schermo. Il PDF mantiene tutto nitido."
+  }
+}

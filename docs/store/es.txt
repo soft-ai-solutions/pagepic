@@ -1,0 +1,11 @@
+Pagepic captura una página web con un clic: la página completa de arriba abajo, la parte que ves o la zona que dibujes.
+
+• Página completa: se desplaza sola y lo une todo en una sola imagen. Las barras fijas aparecen una sola vez y las páginas que se desplazan dentro de un recuadro se capturan enteras.
+• Añade marcas: recorte, flecha, recuadro, lápiz, resaltado y texto. Puedes mover, cambiar o borrar cada marca.
+• Oculta lo que nadie deba ver. La parte oculta se elimina de verdad de la copia y del archivo.
+• Copia con un clic o guarda como PNG, JPG o PDF. El PDF tiene páginas A4 que se cortan, si es posible, entre dos líneas de texto.
+• Atajos: Alt+Shift+1 para la página completa, Alt+Shift+2 para la parte visible, Alt+Shift+3 para una zona. Puedes cambiarlos.
+
+Privada por diseño: sin cuenta, sin subir nada, sin rastreo y sin peticiones de red. Tus imágenes se quedan en tu ordenador y se borran al cerrar su pestaña.
+
+Pagepic solo ve la pestaña en la que estás, y solo cuando pulsas su icono o un atajo. Los navegadores no permiten capturar sus propias páginas, como los ajustes o la tienda de extensiones.

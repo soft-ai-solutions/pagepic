@@ -1,0 +1,11 @@
+Pagepic takes a picture of a web page in one click: the whole page from top to bottom, the part you see, or an area you draw.
+
+• Whole page: it scrolls by itself and joins everything into one picture. Bars that stay on the screen appear once, and pages that scroll inside a box are photographed completely.
+• Mark it up: crop, arrow, box, pen, highlight and text. Every mark can be moved, changed or deleted.
+• Hide what nobody should see. The hidden part is really removed from the copy and the file.
+• Copy with one click, or save as PNG, JPG or PDF. The PDF has A4 pages, cut between two lines of text where possible.
+• Shortcuts: Alt+Shift+1 for the whole page, Alt+Shift+2 for the visible part, Alt+Shift+3 for an area. You can change them.
+
+Private by design: no account, no upload, no tracking, no network requests. Your pictures stay on your computer and are deleted when you close their tab.
+
+Pagepic can only see the tab you are on, and only after you press its icon or a shortcut. Browsers do not allow pictures of their own pages, such as settings and extension stores.

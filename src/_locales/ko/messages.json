@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: 전체 페이지 스크린샷"
+  },
+  "extDescription": {
+    "message": "웹페이지 전체, 보이는 부분, 선택한 영역을 캡처하세요. 표시를 넣고 복사하거나 PNG, JPG, PDF로 저장할 수 있습니다. 업로드하지 않습니다."
+  },
+  "commandFull": {
+    "message": "전체 페이지 캡처"
+  },
+  "commandVisible": {
+    "message": "보이는 부분 캡처"
+  },
+  "commandArea": {
+    "message": "영역을 선택해 캡처"
+  },
+  "modeFull": {
+    "message": "전체 페이지"
+  },
+  "modeFullHint": {
+    "message": "위에서 아래까지 자동으로 스크롤"
+  },
+  "modeVisible": {
+    "message": "보이는 부분"
+  },
+  "modeVisibleHint": {
+    "message": "지금 보이는 화면 그대로"
+  },
+  "modeArea": {
+    "message": "영역 선택"
+  },
+  "modeAreaHint": {
+    "message": "페이지 위에서 상자를 그리세요"
+  },
+  "working": {
+    "message": "캡처하는 중"
+  },
+  "workingHint": {
+    "message": "끝날 때까지 이 탭에 머물러 주세요."
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "promise": {
+    "message": "이미지는 이 컴퓨터에만 남습니다."
+  },
+  "errorRestricted": {
+    "message": "브라우저가 이 페이지의 캡처를 허용하지 않습니다. 일반 웹사이트를 열고 다시 시도하세요."
+  },
+  "errorChanged": {
+    "message": "캡처가 끝나기 전에 페이지나 탭이 바뀌었습니다. 페이지에 머무르며 다시 시도하세요."
+  },
+  "errorZoomed": {
+    "message": "두 손가락으로 페이지가 확대되어 있습니다. 원래 크기로 되돌린 뒤 다시 시도하세요."
+  },
+  "errorFailed": {
+    "message": "캡처하지 못했습니다. 페이지를 새로고침하고 다시 시도하세요."
+  },
+  "areaHint": {
+    "message": "원하는 부분을 드래그하세요. Enter는 보이는 화면 전체를 캡처하고, Esc는 취소합니다."
+  },
+  "opening": {
+    "message": "이미지를 여는 중"
+  },
+  "missing": {
+    "message": "이 이미지는 더 이상 없습니다"
+  },
+  "missingHint": {
+    "message": "이미지는 탭을 닫으면 삭제됩니다. 주소창 옆의 Pagepic 아이콘으로 다시 캡처하세요."
+  },
+  "untitled": {
+    "message": "제목 없는 페이지"
+  },
+  "copy": {
+    "message": "복사"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "copiedLong": {
+    "message": "복사했습니다. 원하는 곳에 붙여넣으세요."
+  },
+  "copyFailed": {
+    "message": "복사 실패"
+  },
+  "copyFailedLong": {
+    "message": "이미지를 복사하지 못했습니다. 대신 PNG로 저장하세요."
+  },
+  "save": {
+    "message": "저장 형식"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "savedLong": {
+    "message": "브라우저가 파일을 저장하고 있습니다: $1"
+  },
+  "saveFailed": {
+    "message": "저장 실패"
+  },
+  "saveFailedLong": {
+    "message": "이미지를 저장하지 못했습니다. 다시 시도하거나 다른 형식을 선택하세요."
+  },
+  "tools": {
+    "message": "도구"
+  },
+  "toolMove": {
+    "message": "이동"
+  },
+  "toolCrop": {
+    "message": "자르기"
+  },
+  "toolArrow": {
+    "message": "화살표"
+  },
+  "toolBox": {
+    "message": "상자"
+  },
+  "toolPen": {
+    "message": "펜"
+  },
+  "toolHighlight": {
+    "message": "형광펜"
+  },
+  "toolText": {
+    "message": "텍스트"
+  },
+  "toolHide": {
+    "message": "가리기"
+  },
+  "hintMove": {
+    "message": "표시를 클릭하면 옮기거나 바꾸거나 삭제할 수 있습니다."
+  },
+  "hintCrop": {
+    "message": "가장자리를 드래그하거나 남길 부분 둘레에 새 상자를 그리세요."
+  },
+  "hintArrow": {
+    "message": "화살표의 시작점에서 끝까지 드래그하세요."
+  },
+  "hintBox": {
+    "message": "이미지 위에서 상자를 그리세요."
+  },
+  "hintPen": {
+    "message": "이미지 위에 그리세요."
+  },
+  "hintText": {
+    "message": "텍스트를 시작할 곳을 클릭하세요."
+  },
+  "hintHide": {
+    "message": "아무도 보면 안 되는 부분을 드래그하세요. 복사본과 파일에서 완전히 지워집니다."
+  },
+  "options": {
+    "message": "옵션"
+  },
+  "color": {
+    "message": "색상"
+  },
+  "thickness": {
+    "message": "굵기"
+  },
+  "color_red": {
+    "message": "빨강"
+  },
+  "color_orange": {
+    "message": "주황"
+  },
+  "color_yellow": {
+    "message": "노랑"
+  },
+  "color_green": {
+    "message": "초록"
+  },
+  "color_blue": {
+    "message": "파랑"
+  },
+  "color_black": {
+    "message": "검정"
+  },
+  "color_white": {
+    "message": "흰색"
+  },
+  "size_thin": {
+    "message": "얇게"
+  },
+  "size_medium": {
+    "message": "보통"
+  },
+  "size_thick": {
+    "message": "굵게"
+  },
+  "deleteMark": {
+    "message": "삭제"
+  },
+  "cropApply": {
+    "message": "자르기"
+  },
+  "undo": {
+    "message": "실행 취소"
+  },
+  "redo": {
+    "message": "다시 실행"
+  },
+  "textPlaceholder": {
+    "message": "여기에 입력"
+  },
+  "zoom": {
+    "message": "확대/축소"
+  },
+  "zoomIn": {
+    "message": "확대"
+  },
+  "zoomOut": {
+    "message": "축소"
+  },
+  "zoomFit": {
+    "message": "창에 맞추기"
+  },
+  "pictureSize": {
+    "message": "$1 × $2픽셀"
+  },
+  "noteTruncated": {
+    "message": "페이지가 매우 길어서 이미지에는 앞부분만 있습니다."
+  },
+  "noteReduced": {
+    "message": "페이지가 매우 길어서 PNG와 JPG는 화면보다 작습니다. PDF는 모두 선명하게 유지됩니다."
+  }
+}

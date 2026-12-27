@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pagepic</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="popup.css" />
+    <link rel="modulepreload" href="i18n.mjs" />
+    <script type="module" src="popup.mjs"></script>
+  </head>
+  <body>
+    <main>
+      <h1><img src="icons/icon-48.png" alt="" width="32" height="32" />Pagepic</h1>
+
+      <div id="choices" class="choices">
+        <button type="button" class="choice choice-main" data-mode="full" autofocus>
+          <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+            <path class="sheet" d="M14 5h20v38H14z" />
+            <path class="line" d="M18 12h12M18 18h12M18 24h8" />
+            <path class="mark" d="M24 29v9M20 34.5l4 4 4-4" />
+          </svg>
+          <span class="words"><strong data-i18n="modeFull"></strong><span data-i18n="modeFullHint"></span></span>
+          <kbd hidden></kbd>
+        </button>
+        <button type="button" class="choice" data-mode="visible">
+          <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+            <path class="sheet" d="M5 10h38v28H5z" />
+            <path class="line" d="M5 17h38" />
+            <path class="line" d="M11 24h16M11 30h10" />
+          </svg>
+          <span class="words"><strong data-i18n="modeVisible"></strong><span data-i18n="modeVisibleHint"></span></span>
+          <kbd hidden></kbd>
+        </button>
+        <button type="button" class="choice" data-mode="area">
+          <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+            <path class="mark" d="M8 17V9h8M32 9h8v8M40 31v8h-8M16 39H8v-8" />
+            <path class="line" d="M24 18v12M18 24h12" />
+          </svg>
+          <span class="words"><strong data-i18n="modeArea"></strong><span data-i18n="modeAreaHint"></span></span>
+          <kbd hidden></kbd>
+        </button>
+      </div>
+
+      <section id="working" class="working" hidden>
+        <p class="working-title" data-i18n="working"></p>
+        <div
+          id="progress"
+          class="progress"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          data-i18n-aria-label="working"
+        ><span></span></div>
+        <p class="note" data-i18n="workingHint"></p>
+        <button id="cancel" type="button" class="plain-button" data-i18n="cancel"></button>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="note promise" data-i18n="promise"></p>
+    </main>
+  </body>
+</html>

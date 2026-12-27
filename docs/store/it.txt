@@ -1,0 +1,11 @@
+Pagepic cattura una pagina web con un clic: la pagina intera dall’alto in basso, la parte che vedi o un’area che disegni.
+
+• Pagina intera: scorre da sola e unisce tutto in un’unica immagine. Le barre fisse compaiono una sola volta e le pagine che scorrono dentro un riquadro vengono catturate per intero.
+• Aggiungi segni: ritaglio, freccia, riquadro, penna, evidenziatore e testo. Puoi spostare, modificare o eliminare ogni segno.
+• Nascondi ciò che nessuno deve vedere. La parte nascosta viene davvero tolta dalla copia e dal file.
+• Copia con un clic oppure salva come PNG, JPG o PDF. Il PDF ha pagine A4, tagliate quando possibile tra due righe di testo.
+• Scorciatoie: Alt+Maiusc+1 per la pagina intera, Alt+Maiusc+2 per la parte visibile, Alt+Maiusc+3 per un’area. Puoi cambiarle.
+
+Privata per scelta: nessun account, nessun caricamento, nessun tracciamento, nessuna richiesta di rete. Le tue immagini restano sul tuo computer e vengono eliminate quando chiudi la loro scheda.
+
+Pagepic vede solo la scheda in cui ti trovi, e solo dopo che premi la sua icona o una scorciatoia. I browser non permettono di catturare le proprie pagine, come le impostazioni o lo store delle estensioni.

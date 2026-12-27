@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: لقطة شاشة للصفحة كاملة"
+  },
+  "extDescription": {
+    "message": "التقط صفحة الويب كاملة أو الجزء الظاهر أو منطقة تختارها. أضف علامات وانسخ واحفظ بصيغة PNG أو JPG أو PDF دون رفع أي شيء."
+  },
+  "commandFull": {
+    "message": "التقاط الصفحة كاملة"
+  },
+  "commandVisible": {
+    "message": "التقاط الجزء الظاهر"
+  },
+  "commandArea": {
+    "message": "تحديد منطقة والتقاطها"
+  },
+  "modeFull": {
+    "message": "الصفحة كاملة"
+  },
+  "modeFullHint": {
+    "message": "من أعلاها إلى أسفلها، وتتحرك وحدها"
+  },
+  "modeVisible": {
+    "message": "الجزء الظاهر"
+  },
+  "modeVisibleHint": {
+    "message": "ما تراه الآن تمامًا"
+  },
+  "modeArea": {
+    "message": "تحديد منطقة"
+  },
+  "modeAreaHint": {
+    "message": "ارسم إطارًا فوق الصفحة"
+  },
+  "working": {
+    "message": "جارٍ التقاط الصورة"
+  },
+  "workingHint": {
+    "message": "ابقَ في علامة التبويب هذه حتى تنتهي."
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "promise": {
+    "message": "تبقى صورك على هذا الكمبيوتر."
+  },
+  "errorRestricted": {
+    "message": "لا يسمح المتصفح بالتقاط هذه الصفحة. افتح موقعًا عاديًا وحاول مرة أخرى."
+  },
+  "errorChanged": {
+    "message": "تغيّرت الصفحة أو علامة التبويب قبل اكتمال الصورة. ابقَ في الصفحة وحاول مرة أخرى."
+  },
+  "errorZoomed": {
+    "message": "الصفحة مكبّرة بإصبعين. أعدها إلى حجمها الطبيعي وحاول مرة أخرى."
+  },
+  "errorFailed": {
+    "message": "تعذّر التقاط الصورة. أعد تحميل الصفحة وحاول مرة أخرى."
+  },
+  "areaHint": {
+    "message": "اسحب فوق الجزء الذي تريده. يلتقط Enter كل ما تراه، ويلغي Esc."
+  },
+  "opening": {
+    "message": "جارٍ فتح صورتك"
+  },
+  "missing": {
+    "message": "لم تعد هذه الصورة هنا"
+  },
+  "missingHint": {
+    "message": "تُحذف الصورة عند إغلاق علامة تبويبها. التقط صورة جديدة برمز Pagepic بجوار شريط العنوان."
+  },
+  "untitled": {
+    "message": "صفحة بلا عنوان"
+  },
+  "copy": {
+    "message": "نسخ"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "copiedLong": {
+    "message": "تم النسخ. الصق الصورة حيث تشاء."
+  },
+  "copyFailed": {
+    "message": "لم يتم النسخ"
+  },
+  "copyFailedLong": {
+    "message": "تعذّر نسخ الصورة. احفظها بصيغة PNG بدلًا من ذلك."
+  },
+  "save": {
+    "message": "حفظ بصيغة"
+  },
+  "saved": {
+    "message": "تم الحفظ"
+  },
+  "savedLong": {
+    "message": "متصفحك يحفظ الملف: $1"
+  },
+  "saveFailed": {
+    "message": "لم يتم الحفظ"
+  },
+  "saveFailedLong": {
+    "message": "تعذّر حفظ الصورة. حاول مرة أخرى أو اختر صيغة أخرى."
+  },
+  "tools": {
+    "message": "الأدوات"
+  },
+  "toolMove": {
+    "message": "تحريك"
+  },
+  "toolCrop": {
+    "message": "اقتصاص"
+  },
+  "toolArrow": {
+    "message": "سهم"
+  },
+  "toolBox": {
+    "message": "إطار"
+  },
+  "toolPen": {
+    "message": "قلم"
+  },
+  "toolHighlight": {
+    "message": "تمييز"
+  },
+  "toolText": {
+    "message": "نص"
+  },
+  "toolHide": {
+    "message": "إخفاء"
+  },
+  "hintMove": {
+    "message": "انقر على علامة لتحريكها أو تغييرها أو حذفها."
+  },
+  "hintCrop": {
+    "message": "اسحب الحواف أو ارسم إطارًا جديدًا حول الجزء الذي تريد إبقاءه."
+  },
+  "hintArrow": {
+    "message": "اسحب من بداية السهم إلى رأسه."
+  },
+  "hintBox": {
+    "message": "ارسم إطارًا فوق الصورة."
+  },
+  "hintPen": {
+    "message": "ارسم فوق الصورة."
+  },
+  "hintText": {
+    "message": "انقر حيث يجب أن يبدأ النص."
+  },
+  "hintHide": {
+    "message": "اسحب فوق ما لا يجب أن يراه أحد. يُزال من النسخة ومن الملف."
+  },
+  "options": {
+    "message": "الخيارات"
+  },
+  "color": {
+    "message": "اللون"
+  },
+  "thickness": {
+    "message": "السُّمك"
+  },
+  "color_red": {
+    "message": "أحمر"
+  },
+  "color_orange": {
+    "message": "برتقالي"
+  },
+  "color_yellow": {
+    "message": "أصفر"
+  },
+  "color_green": {
+    "message": "أخضر"
+  },
+  "color_blue": {
+    "message": "أزرق"
+  },
+  "color_black": {
+    "message": "أسود"
+  },
+  "color_white": {
+    "message": "أبيض"
+  },
+  "size_thin": {
+    "message": "رفيع"
+  },
+  "size_medium": {
+    "message": "متوسط"
+  },
+  "size_thick": {
+    "message": "سميك"
+  },
+  "deleteMark": {
+    "message": "حذف"
+  },
+  "cropApply": {
+    "message": "اقتصاص"
+  },
+  "undo": {
+    "message": "تراجع"
+  },
+  "redo": {
+    "message": "إعادة"
+  },
+  "textPlaceholder": {
+    "message": "اكتب هنا"
+  },
+  "zoom": {
+    "message": "التكبير"
+  },
+  "zoomIn": {
+    "message": "تكبير"
+  },
+  "zoomOut": {
+    "message": "تصغير"
+  },
+  "zoomFit": {
+    "message": "ملاءمة النافذة"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 بكسل"
+  },
+  "noteTruncated": {
+    "message": "هذه الصفحة طويلة جدًا. تعرض الصورة الجزء الأول منها."
+  },
+  "noteReduced": {
+    "message": "هذه الصفحة طويلة جدًا، لذا تكون PNG وJPG أصغر مما على الشاشة. يحافظ PDF على وضوح كل شيء."
+  }
+}

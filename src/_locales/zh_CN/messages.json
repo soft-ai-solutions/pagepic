@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic：整页截图"
+  },
+  "extDescription": {
+    "message": "截取整个网页、可见部分或选定区域。可以标注、复制，并保存为 PNG、JPG 或 PDF。不会上传任何内容。"
+  },
+  "commandFull": {
+    "message": "截取整个页面"
+  },
+  "commandVisible": {
+    "message": "截取可见部分"
+  },
+  "commandArea": {
+    "message": "选择区域并截图"
+  },
+  "modeFull": {
+    "message": "整个页面"
+  },
+  "modeFullHint": {
+    "message": "从上到下，自动滚动"
+  },
+  "modeVisible": {
+    "message": "可见部分"
+  },
+  "modeVisibleHint": {
+    "message": "与您现在看到的完全一样"
+  },
+  "modeArea": {
+    "message": "选择区域"
+  },
+  "modeAreaHint": {
+    "message": "在页面上拖出一个方框"
+  },
+  "working": {
+    "message": "正在截图"
+  },
+  "workingHint": {
+    "message": "完成之前请停留在此标签页。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "promise": {
+    "message": "您的截图只保存在这台电脑上。"
+  },
+  "errorRestricted": {
+    "message": "浏览器不允许截取此页面。请打开普通网站后重试。"
+  },
+  "errorChanged": {
+    "message": "截图完成前页面或标签页发生了变化。请停留在页面上重试。"
+  },
+  "errorZoomed": {
+    "message": "页面已被双指放大。请恢复到正常大小后重试。"
+  },
+  "errorFailed": {
+    "message": "截图失败。请重新加载页面后重试。"
+  },
+  "areaHint": {
+    "message": "拖动选择想要的部分。按 Enter 截取整个可见画面，按 Esc 取消。"
+  },
+  "opening": {
+    "message": "正在打开您的截图"
+  },
+  "missing": {
+    "message": "这张截图已不存在"
+  },
+  "missingHint": {
+    "message": "关闭标签页后，截图会被删除。请点击地址栏旁的 Pagepic 图标重新截图。"
+  },
+  "untitled": {
+    "message": "无标题页面"
+  },
+  "copy": {
+    "message": "复制"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "copiedLong": {
+    "message": "已复制，可以粘贴到任何地方。"
+  },
+  "copyFailed": {
+    "message": "复制失败"
+  },
+  "copyFailedLong": {
+    "message": "无法复制截图。请改为保存成 PNG。"
+  },
+  "save": {
+    "message": "保存为"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "savedLong": {
+    "message": "浏览器正在保存文件：$1"
+  },
+  "saveFailed": {
+    "message": "保存失败"
+  },
+  "saveFailedLong": {
+    "message": "无法保存截图。请重试或选择其他格式。"
+  },
+  "tools": {
+    "message": "工具"
+  },
+  "toolMove": {
+    "message": "移动"
+  },
+  "toolCrop": {
+    "message": "裁剪"
+  },
+  "toolArrow": {
+    "message": "箭头"
+  },
+  "toolBox": {
+    "message": "方框"
+  },
+  "toolPen": {
+    "message": "画笔"
+  },
+  "toolHighlight": {
+    "message": "荧光笔"
+  },
+  "toolText": {
+    "message": "文字"
+  },
+  "toolHide": {
+    "message": "隐藏"
+  },
+  "hintMove": {
+    "message": "点击标注即可移动、修改或删除。"
+  },
+  "hintCrop": {
+    "message": "拖动边缘，或在要保留的部分周围拖出新的方框。"
+  },
+  "hintArrow": {
+    "message": "从箭头的起点拖到箭尖。"
+  },
+  "hintBox": {
+    "message": "在图片上拖出一个方框。"
+  },
+  "hintPen": {
+    "message": "在图片上绘制。"
+  },
+  "hintText": {
+    "message": "点击文字开始的位置。"
+  },
+  "hintHide": {
+    "message": "拖动盖住不想让人看到的内容。它会从副本和文件中彻底移除。"
+  },
+  "options": {
+    "message": "选项"
+  },
+  "color": {
+    "message": "颜色"
+  },
+  "thickness": {
+    "message": "粗细"
+  },
+  "color_red": {
+    "message": "红色"
+  },
+  "color_orange": {
+    "message": "橙色"
+  },
+  "color_yellow": {
+    "message": "黄色"
+  },
+  "color_green": {
+    "message": "绿色"
+  },
+  "color_blue": {
+    "message": "蓝色"
+  },
+  "color_black": {
+    "message": "黑色"
+  },
+  "color_white": {
+    "message": "白色"
+  },
+  "size_thin": {
+    "message": "细"
+  },
+  "size_medium": {
+    "message": "中"
+  },
+  "size_thick": {
+    "message": "粗"
+  },
+  "deleteMark": {
+    "message": "删除"
+  },
+  "cropApply": {
+    "message": "裁剪"
+  },
+  "undo": {
+    "message": "撤销"
+  },
+  "redo": {
+    "message": "重做"
+  },
+  "textPlaceholder": {
+    "message": "在此输入"
+  },
+  "zoom": {
+    "message": "缩放"
+  },
+  "zoomIn": {
+    "message": "放大"
+  },
+  "zoomOut": {
+    "message": "缩小"
+  },
+  "zoomFit": {
+    "message": "适应窗口"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 像素"
+  },
+  "noteTruncated": {
+    "message": "页面很长，截图只包含前面的部分。"
+  },
+  "noteReduced": {
+    "message": "页面很长，因此 PNG 和 JPG 比屏幕上小。PDF 会保持全部清晰。"
+  }
+}

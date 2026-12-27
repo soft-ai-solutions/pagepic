@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: Full Page Screenshot"
+  },
+  "extDescription": {
+    "message": "Take a picture of a whole web page, the visible part or an area. Mark it up, copy it, save it as PNG, JPG or PDF. No uploads."
+  },
+  "commandFull": {
+    "message": "Take a picture of the whole page"
+  },
+  "commandVisible": {
+    "message": "Take a picture of the visible part"
+  },
+  "commandArea": {
+    "message": "Select an area and take a picture of it"
+  },
+  "modeFull": {
+    "message": "Whole page"
+  },
+  "modeFullHint": {
+    "message": "From top to bottom, it scrolls by itself"
+  },
+  "modeVisible": {
+    "message": "Visible part"
+  },
+  "modeVisibleHint": {
+    "message": "Exactly what you see now"
+  },
+  "modeArea": {
+    "message": "Select an area"
+  },
+  "modeAreaHint": {
+    "message": "Drag a box over the page"
+  },
+  "working": {
+    "message": "Taking the picture"
+  },
+  "workingHint": {
+    "message": "Stay on this tab until it is done."
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "promise": {
+    "message": "Your pictures stay on this computer."
+  },
+  "errorRestricted": {
+    "message": "The browser does not let extensions photograph this page. Open a normal website and try again."
+  },
+  "errorChanged": {
+    "message": "The page or the tab changed before the picture was ready. Stay on the page and try again."
+  },
+  "errorZoomed": {
+    "message": "The page is enlarged with two fingers. Bring it back to its normal size and try again."
+  },
+  "errorFailed": {
+    "message": "The picture could not be taken. Reload the page and try again."
+  },
+  "areaHint": {
+    "message": "Drag over the part you want. Enter takes everything you see, Esc cancels."
+  },
+  "opening": {
+    "message": "Opening your picture"
+  },
+  "missing": {
+    "message": "This picture is no longer here"
+  },
+  "missingHint": {
+    "message": "A picture is deleted when you close its tab. Take a new one with the Pagepic icon next to the address bar."
+  },
+  "untitled": {
+    "message": "Untitled page"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copiedLong": {
+    "message": "Copied. Paste it wherever you like."
+  },
+  "copyFailed": {
+    "message": "Not copied"
+  },
+  "copyFailedLong": {
+    "message": "The picture could not be copied. Save it as PNG instead."
+  },
+  "save": {
+    "message": "Save as"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "savedLong": {
+    "message": "Your browser is saving the file: $1"
+  },
+  "saveFailed": {
+    "message": "Not saved"
+  },
+  "saveFailedLong": {
+    "message": "The picture could not be saved. Try again, or choose another format."
+  },
+  "tools": {
+    "message": "Tools"
+  },
+  "toolMove": {
+    "message": "Move"
+  },
+  "toolCrop": {
+    "message": "Crop"
+  },
+  "toolArrow": {
+    "message": "Arrow"
+  },
+  "toolBox": {
+    "message": "Box"
+  },
+  "toolPen": {
+    "message": "Pen"
+  },
+  "toolHighlight": {
+    "message": "Highlight"
+  },
+  "toolText": {
+    "message": "Text"
+  },
+  "toolHide": {
+    "message": "Hide"
+  },
+  "hintMove": {
+    "message": "Click a mark to move, change or delete it."
+  },
+  "hintCrop": {
+    "message": "Drag the edges, or drag a new box around the part to keep."
+  },
+  "hintArrow": {
+    "message": "Drag from the start of the arrow to its point."
+  },
+  "hintBox": {
+    "message": "Drag a box over the picture."
+  },
+  "hintPen": {
+    "message": "Draw on the picture."
+  },
+  "hintText": {
+    "message": "Click where the text should start."
+  },
+  "hintHide": {
+    "message": "Drag over what nobody should see. It is removed from the copy and the file."
+  },
+  "options": {
+    "message": "Options"
+  },
+  "color": {
+    "message": "Color"
+  },
+  "thickness": {
+    "message": "Thickness"
+  },
+  "color_red": {
+    "message": "Red"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_yellow": {
+    "message": "Yellow"
+  },
+  "color_green": {
+    "message": "Green"
+  },
+  "color_blue": {
+    "message": "Blue"
+  },
+  "color_black": {
+    "message": "Black"
+  },
+  "color_white": {
+    "message": "White"
+  },
+  "size_thin": {
+    "message": "Thin"
+  },
+  "size_medium": {
+    "message": "Medium"
+  },
+  "size_thick": {
+    "message": "Thick"
+  },
+  "deleteMark": {
+    "message": "Delete"
+  },
+  "cropApply": {
+    "message": "Crop"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "redo": {
+    "message": "Redo"
+  },
+  "textPlaceholder": {
+    "message": "Type here"
+  },
+  "zoom": {
+    "message": "Zoom"
+  },
+  "zoomIn": {
+    "message": "Zoom in"
+  },
+  "zoomOut": {
+    "message": "Zoom out"
+  },
+  "zoomFit": {
+    "message": "Fit to the window"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 pixels"
+  },
+  "noteTruncated": {
+    "message": "This page is very long. The picture shows its first part."
+  },
+  "noteReduced": {
+    "message": "This page is very long, so PNG and JPG are smaller than on your screen. PDF keeps everything sharp."
+  }
+}

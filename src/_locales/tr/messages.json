@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: Tam Sayfa Ekran Görüntüsü"
+  },
+  "extDescription": {
+    "message": "Bütün sayfanın, görünen kısmın ya da seçtiğiniz alanın görüntüsünü alın; işaretleyin, kopyalayın, PNG, JPG ya da PDF kaydedin."
+  },
+  "commandFull": {
+    "message": "Bütün sayfanın görüntüsünü al"
+  },
+  "commandVisible": {
+    "message": "Görünen kısmın görüntüsünü al"
+  },
+  "commandArea": {
+    "message": "Alan seç ve görüntüsünü al"
+  },
+  "modeFull": {
+    "message": "Bütün sayfa"
+  },
+  "modeFullHint": {
+    "message": "Baştan sona, sayfayı kendisi kaydırır"
+  },
+  "modeVisible": {
+    "message": "Görünen kısım"
+  },
+  "modeVisibleHint": {
+    "message": "Şu anda ne görüyorsanız o"
+  },
+  "modeArea": {
+    "message": "Alan seç"
+  },
+  "modeAreaHint": {
+    "message": "Sayfanın üzerinde bir kutu çizin"
+  },
+  "working": {
+    "message": "Görüntü alınıyor"
+  },
+  "workingHint": {
+    "message": "Bitene kadar bu sekmede kalın."
+  },
+  "cancel": {
+    "message": "Vazgeç"
+  },
+  "promise": {
+    "message": "Görüntüleriniz bu bilgisayarda kalır."
+  },
+  "errorRestricted": {
+    "message": "Tarayıcı bu sayfanın görüntüsünün alınmasına izin vermiyor. Normal bir web sitesi açıp yeniden deneyin."
+  },
+  "errorChanged": {
+    "message": "Görüntü hazır olmadan sayfa ya da sekme değişti. Sayfada kalıp yeniden deneyin."
+  },
+  "errorZoomed": {
+    "message": "Sayfa iki parmakla büyütülmüş. Normal boyuna getirip yeniden deneyin."
+  },
+  "errorFailed": {
+    "message": "Görüntü alınamadı. Sayfayı yenileyip yeniden deneyin."
+  },
+  "areaHint": {
+    "message": "İstediğiniz yerin üzerinde sürükleyin. Enter görünen her şeyi alır, Esc vazgeçer."
+  },
+  "opening": {
+    "message": "Görüntünüz açılıyor"
+  },
+  "missing": {
+    "message": "Bu görüntü artık burada değil"
+  },
+  "missingHint": {
+    "message": "Görüntü, sekmesi kapatılınca silinir. Adres çubuğunun yanındaki Pagepic simgesiyle yenisini alabilirsiniz."
+  },
+  "untitled": {
+    "message": "Adsız sayfa"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "copiedLong": {
+    "message": "Kopyalandı. İstediğiniz yere yapıştırabilirsiniz."
+  },
+  "copyFailed": {
+    "message": "Kopyalanamadı"
+  },
+  "copyFailedLong": {
+    "message": "Görüntü kopyalanamadı. Bunun yerine PNG olarak kaydedin."
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "savedLong": {
+    "message": "Tarayıcınız dosyayı kaydediyor: $1"
+  },
+  "saveFailed": {
+    "message": "Kaydedilemedi"
+  },
+  "saveFailedLong": {
+    "message": "Görüntü kaydedilemedi. Yeniden deneyin ya da başka bir biçim seçin."
+  },
+  "tools": {
+    "message": "Araçlar"
+  },
+  "toolMove": {
+    "message": "Taşı"
+  },
+  "toolCrop": {
+    "message": "Kırp"
+  },
+  "toolArrow": {
+    "message": "Ok"
+  },
+  "toolBox": {
+    "message": "Kutu"
+  },
+  "toolPen": {
+    "message": "Kalem"
+  },
+  "toolHighlight": {
+    "message": "Vurgula"
+  },
+  "toolText": {
+    "message": "Yazı"
+  },
+  "toolHide": {
+    "message": "Gizle"
+  },
+  "hintMove": {
+    "message": "Taşımak, değiştirmek ya da silmek için bir işarete tıklayın."
+  },
+  "hintCrop": {
+    "message": "Kenarları sürükleyin ya da kalacak kısmın çevresine yeni bir kutu çizin."
+  },
+  "hintArrow": {
+    "message": "Okun başından ucuna doğru sürükleyin."
+  },
+  "hintBox": {
+    "message": "Görüntünün üzerinde bir kutu çizin."
+  },
+  "hintPen": {
+    "message": "Görüntünün üzerine çizin."
+  },
+  "hintText": {
+    "message": "Yazının başlayacağı yere tıklayın."
+  },
+  "hintHide": {
+    "message": "Kimsenin görmemesi gereken yerin üzerinde sürükleyin. Kopyadan ve dosyadan tamamen silinir."
+  },
+  "options": {
+    "message": "Seçenekler"
+  },
+  "color": {
+    "message": "Renk"
+  },
+  "thickness": {
+    "message": "Kalınlık"
+  },
+  "color_red": {
+    "message": "Kırmızı"
+  },
+  "color_orange": {
+    "message": "Turuncu"
+  },
+  "color_yellow": {
+    "message": "Sarı"
+  },
+  "color_green": {
+    "message": "Yeşil"
+  },
+  "color_blue": {
+    "message": "Mavi"
+  },
+  "color_black": {
+    "message": "Siyah"
+  },
+  "color_white": {
+    "message": "Beyaz"
+  },
+  "size_thin": {
+    "message": "İnce"
+  },
+  "size_medium": {
+    "message": "Orta"
+  },
+  "size_thick": {
+    "message": "Kalın"
+  },
+  "deleteMark": {
+    "message": "Sil"
+  },
+  "cropApply": {
+    "message": "Kırp"
+  },
+  "undo": {
+    "message": "Geri al"
+  },
+  "redo": {
+    "message": "Yinele"
+  },
+  "textPlaceholder": {
+    "message": "Buraya yazın"
+  },
+  "zoom": {
+    "message": "Yakınlaştırma"
+  },
+  "zoomIn": {
+    "message": "Yakınlaştır"
+  },
+  "zoomOut": {
+    "message": "Uzaklaştır"
+  },
+  "zoomFit": {
+    "message": "Pencereye sığdır"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 piksel"
+  },
+  "noteTruncated": {
+    "message": "Bu sayfa çok uzun. Görüntüde ilk kısmı var."
+  },
+  "noteReduced": {
+    "message": "Bu sayfa çok uzun, bu yüzden PNG ve JPG ekrandakinden küçük olur. PDF her şeyi net tutar."
+  }
+}

@@ -1,0 +1,11 @@
+Pagepic macht mit einem Klick ein Bild von einer Webseite: die ganze Seite von oben bis unten, den sichtbaren Teil oder einen Bereich, den Sie aufziehen.
+
+• Ganze Seite: Pagepic scrollt selbst und fügt alles zu einem Bild zusammen. Leisten, die am Bildschirm haften, erscheinen nur einmal, und Seiten, die in einem Kasten scrollen, werden vollständig aufgenommen.
+• Markieren: Zuschneiden, Pfeil, Rahmen, Stift, Textmarker und Text. Jede Markierung lässt sich verschieben, ändern oder löschen.
+• Verbergen, was niemand sehen soll. Der verborgene Teil wird wirklich aus der Kopie und der Datei entfernt.
+• Mit einem Klick kopieren oder als PNG, JPG oder PDF speichern. Das PDF hat A4-Seiten, die möglichst zwischen zwei Textzeilen getrennt werden.
+• Tastenkürzel: Alt+Shift+1 für die ganze Seite, Alt+Shift+2 für den sichtbaren Teil, Alt+Shift+3 für einen Bereich. Sie können sie ändern.
+
+Privat von Anfang an: kein Konto, kein Hochladen, kein Tracking, keine Netzwerkanfragen. Ihre Bilder bleiben auf Ihrem Computer und werden gelöscht, wenn Sie ihren Tab schließen.
+
+Pagepic sieht nur den Tab, in dem Sie gerade sind, und nur, nachdem Sie auf das Symbol geklickt oder ein Tastenkürzel gedrückt haben. Browser erlauben keine Bilder ihrer eigenen Seiten, etwa der Einstellungen oder des Erweiterungs-Stores.

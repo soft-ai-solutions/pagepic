@@ -1,0 +1,76 @@
+{
+ "id": "pagepic-a",
+ "name": "Pagepic",
+ "background": {
+  "angle": 180,
+  "stops": [
+   [
+    "#ff9a3d",
+    0
+   ],
+   [
+    "#f0561d",
+    0.5
+   ],
+   [
+    "#a51d3f",
+    1
+   ]
+  ],
+  "glow": {
+   "cx": 0.22,
+   "cy": 0.08,
+   "r": 0.65,
+   "color": "#fff1c9",
+   "opacity": 0.38
+  }
+ },
+ "layers": [
+  {
+   "id": "glass",
+   "shape": {
+    "type": "rect",
+    "x": 196,
+    "y": 300,
+    "w": 632,
+    "h": 440,
+    "r": 96
+   },
+   "glass": {
+    "tint": "#ffe2c4",
+    "alpha": 0.24,
+    "frost": 0.6,
+    "shadow": 0.3
+   }
+  },
+  {
+   "id": "page",
+   "shape": {
+    "type": "rect",
+    "x": 342,
+    "y": 150,
+    "w": 340,
+    "h": 724,
+    "r": 52
+   },
+   "solid": {
+    "color": "#fffaf4",
+    "top": "#ffffff",
+    "shadow": 0.35
+   }
+  },
+  {
+   "id": "frame",
+   "shape": {
+    "type": "path",
+    "d": "M196 420V330a92 92 0 0 1 92-92H378M646 786H736a92 92 0 0 0 92-92V604"
+   },
+   "tube": {
+    "width": 68,
+    "color": "#3a1030",
+    "edge": "#1d0618",
+    "shadow": 0.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "pagepic-b",
+ "name": "Pagepic",
+ "background": {
+  "angle": 180,
+  "stops": [
+   [
+    "#ffb14a",
+    0
+   ],
+   [
+    "#ea5a24",
+    0.55
+   ],
+   [
+    "#8c1b47",
+    1
+   ]
+  ],
+  "glow": {
+   "cx": 0.22,
+   "cy": 0.08,
+   "r": 0.65,
+   "color": "#fff1c9",
+   "opacity": 0.38
+  }
+ },
+ "layers": [
+  {
+   "id": "back",
+   "shape": {
+    "type": "rect",
+    "x": 190,
+    "y": 210,
+    "w": 644,
+    "h": 470,
+    "r": 100
+   },
+   "glass": {
+    "tint": "#ffdcc0",
+    "alpha": 0.26,
+    "frost": 0.6,
+    "shadow": 0.3
+   }
+  },
+  {
+   "id": "page",
+   "shape": {
+    "type": "path",
+    "d": "M400 176H624a56 56 0 0 1 56 56V800a40 40 0 0 1-68 28l-34-32a40 40 0 0 0-54 0l-10 9a40 40 0 0 1-54 0l-10-9a40 40 0 0 0-54 0l-8 8a30 30 0 0 1-52-20V232a56 56 0 0 1 64-56z"
+   },
+   "solid": {
+    "color": "#fffaf4",
+    "top": "#ffffff",
+    "shadow": 0.35
+   }
+  },
+  {
+   "id": "lens",
+   "shape": {
+    "type": "circle",
+    "cx": 512,
+    "cy": 440,
+    "r": 96
+   },
+   "tube": {
+    "width": 64,
+    "color": "#d8431b",
+    "edge": "#8f2410",
+    "shadow": 0.35
+   }
+  }
+ ]
+}

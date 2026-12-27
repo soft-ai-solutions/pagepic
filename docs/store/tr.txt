@@ -1,0 +1,11 @@
+Pagepic bir web sayfasının görüntüsünü tek tıkla alır: yukarıdan aşağıya tüm sayfa, gördüğünüz bölüm ya da seçtiğiniz alan.
+
+• Tüm sayfa: kendisi kaydırır ve hepsini tek görüntüde birleştirir. Ekranda sabit kalan çubuklar bir kez görünür, bir kutunun içinde kayan sayfaların da tamamı alınır.
+• İşaretleyin: kırpma, ok, kutu, kalem, vurgu ve yazı. Her işareti taşıyabilir, değiştirebilir, silebilirsiniz.
+• Kimsenin görmemesi gereken yeri gizleyin. Gizlenen bölüm kopyadan ve dosyadan gerçekten çıkarılır.
+• Tek tıkla kopyalayın ya da PNG, JPG veya PDF olarak kaydedin. PDF A4 sayfalıdır; sayfalar mümkün olduğunda iki satırın arasından bölünür.
+• Kısayollar: tüm sayfa için Alt+Shift+1, görünen bölüm için Alt+Shift+2, alan için Alt+Shift+3. İsterseniz değiştirebilirsiniz.
+
+Gizliliğiniz korunur: hesap yok, yükleme yok, takip yok, ağ isteği yok. Görüntüleriniz bilgisayarınızda kalır ve sekmelerini kapattığınızda silinir.
+
+Pagepic yalnız bulunduğunuz sekmeyi, o da simgesine ya da bir kısayola bastığınızda görür. Tarayıcılar ayarlar ve eklenti mağazası gibi kendi sayfalarının görüntüsünün alınmasına izin vermez.

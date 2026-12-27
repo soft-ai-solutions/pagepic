@@ -1,0 +1,11 @@
+Pagepic capture une page web en un clic : la page entière de haut en bas, la partie que vous voyez ou une zone que vous tracez.
+
+• Page entière : elle défile toute seule et tout est réuni en une seule image. Les barres fixes n’apparaissent qu’une fois et les pages qui défilent dans un cadre sont capturées en entier.
+• Annotez : recadrage, flèche, cadre, crayon, surlignage et texte. Chaque annotation peut être déplacée, modifiée ou supprimée.
+• Masquez ce que personne ne doit voir. La partie masquée est réellement retirée de la copie et du fichier.
+• Copiez en un clic, ou enregistrez en PNG, JPG ou PDF. Le PDF est en pages A4, coupées si possible entre deux lignes de texte.
+• Raccourcis : Alt+Maj+1 pour la page entière, Alt+Maj+2 pour la partie visible, Alt+Maj+3 pour une zone. Vous pouvez les modifier.
+
+Privé par conception : pas de compte, pas d’envoi, pas de suivi, aucune requête réseau. Vos images restent sur votre ordinateur et sont supprimées quand vous fermez leur onglet.
+
+Pagepic ne voit que l’onglet où vous êtes, et seulement après un clic sur son icône ou un raccourci. Les navigateurs n’autorisent pas la capture de leurs propres pages, comme les réglages ou la boutique d’extensions.

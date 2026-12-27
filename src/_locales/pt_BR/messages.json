@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Pagepic: captura de página inteira"
+  },
+  "extDescription": {
+    "message": "Capture uma página inteira, a parte visível ou uma área. Marque, copie e salve em PNG, JPG ou PDF. Nada é enviado."
+  },
+  "commandFull": {
+    "message": "Capturar a página inteira"
+  },
+  "commandVisible": {
+    "message": "Capturar a parte visível"
+  },
+  "commandArea": {
+    "message": "Selecionar uma área e capturar"
+  },
+  "modeFull": {
+    "message": "Página inteira"
+  },
+  "modeFullHint": {
+    "message": "De cima a baixo, ela rola sozinha"
+  },
+  "modeVisible": {
+    "message": "Parte visível"
+  },
+  "modeVisibleHint": {
+    "message": "Exatamente o que você vê agora"
+  },
+  "modeArea": {
+    "message": "Selecionar uma área"
+  },
+  "modeAreaHint": {
+    "message": "Desenhe uma caixa sobre a página"
+  },
+  "working": {
+    "message": "Fazendo a captura"
+  },
+  "workingHint": {
+    "message": "Fique nesta aba até terminar."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "promise": {
+    "message": "Suas capturas ficam neste computador."
+  },
+  "errorRestricted": {
+    "message": "O navegador não permite capturar esta página. Abra um site comum e tente de novo."
+  },
+  "errorChanged": {
+    "message": "A página ou a aba mudou antes de a captura ficar pronta. Fique na página e tente de novo."
+  },
+  "errorZoomed": {
+    "message": "A página está ampliada com dois dedos. Volte ao tamanho normal e tente de novo."
+  },
+  "errorFailed": {
+    "message": "Não foi possível fazer a captura. Recarregue a página e tente de novo."
+  },
+  "areaHint": {
+    "message": "Arraste sobre a parte que você quer. Enter captura tudo o que está visível, Esc cancela."
+  },
+  "opening": {
+    "message": "Abrindo sua captura"
+  },
+  "missing": {
+    "message": "Esta captura não está mais aqui"
+  },
+  "missingHint": {
+    "message": "Uma captura é apagada quando você fecha a aba dela. Faça outra com o ícone do Pagepic ao lado da barra de endereço."
+  },
+  "untitled": {
+    "message": "Página sem título"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "Copiada"
+  },
+  "copiedLong": {
+    "message": "Copiada. Cole onde quiser."
+  },
+  "copyFailed": {
+    "message": "Não copiada"
+  },
+  "copyFailedLong": {
+    "message": "Não foi possível copiar a captura. Salve em PNG."
+  },
+  "save": {
+    "message": "Salvar como"
+  },
+  "saved": {
+    "message": "Salva"
+  },
+  "savedLong": {
+    "message": "Seu navegador está salvando o arquivo: $1"
+  },
+  "saveFailed": {
+    "message": "Não salva"
+  },
+  "saveFailedLong": {
+    "message": "Não foi possível salvar a captura. Tente de novo ou escolha outro formato."
+  },
+  "tools": {
+    "message": "Ferramentas"
+  },
+  "toolMove": {
+    "message": "Mover"
+  },
+  "toolCrop": {
+    "message": "Cortar"
+  },
+  "toolArrow": {
+    "message": "Seta"
+  },
+  "toolBox": {
+    "message": "Caixa"
+  },
+  "toolPen": {
+    "message": "Lápis"
+  },
+  "toolHighlight": {
+    "message": "Destacar"
+  },
+  "toolText": {
+    "message": "Texto"
+  },
+  "toolHide": {
+    "message": "Ocultar"
+  },
+  "hintMove": {
+    "message": "Clique em uma marca para mover, mudar ou apagar."
+  },
+  "hintCrop": {
+    "message": "Arraste as bordas ou desenhe uma nova caixa em volta da parte que vai ficar."
+  },
+  "hintArrow": {
+    "message": "Arraste do começo da seta até a ponta."
+  },
+  "hintBox": {
+    "message": "Desenhe uma caixa sobre a imagem."
+  },
+  "hintPen": {
+    "message": "Desenhe sobre a imagem."
+  },
+  "hintText": {
+    "message": "Clique onde o texto deve começar."
+  },
+  "hintHide": {
+    "message": "Arraste sobre o que ninguém deve ver. Isso é removido da cópia e do arquivo."
+  },
+  "options": {
+    "message": "Opções"
+  },
+  "color": {
+    "message": "Cor"
+  },
+  "thickness": {
+    "message": "Espessura"
+  },
+  "color_red": {
+    "message": "Vermelho"
+  },
+  "color_orange": {
+    "message": "Laranja"
+  },
+  "color_yellow": {
+    "message": "Amarelo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_black": {
+    "message": "Preto"
+  },
+  "color_white": {
+    "message": "Branco"
+  },
+  "size_thin": {
+    "message": "Fino"
+  },
+  "size_medium": {
+    "message": "Médio"
+  },
+  "size_thick": {
+    "message": "Grosso"
+  },
+  "deleteMark": {
+    "message": "Apagar"
+  },
+  "cropApply": {
+    "message": "Cortar"
+  },
+  "undo": {
+    "message": "Desfazer"
+  },
+  "redo": {
+    "message": "Refazer"
+  },
+  "textPlaceholder": {
+    "message": "Escreva aqui"
+  },
+  "zoom": {
+    "message": "Zoom"
+  },
+  "zoomIn": {
+    "message": "Aumentar"
+  },
+  "zoomOut": {
+    "message": "Diminuir"
+  },
+  "zoomFit": {
+    "message": "Ajustar à janela"
+  },
+  "pictureSize": {
+    "message": "$1 × $2 pixels"
+  },
+  "noteTruncated": {
+    "message": "Esta página é muito longa. A captura mostra a primeira parte."
+  },
+  "noteReduced": {
+    "message": "Esta página é muito longa, por isso PNG e JPG ficam menores que na tela. O PDF mantém tudo nítido."
+  }
+}

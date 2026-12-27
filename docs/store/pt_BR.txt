@@ -1,0 +1,11 @@
+O Pagepic captura uma página da web com um clique: a página inteira de cima a baixo, a parte que você vê ou uma área que você desenhar.
+
+• Página inteira: rola sozinha e junta tudo em uma única imagem. Barras fixas aparecem uma só vez, e páginas que rolam dentro de uma caixa são capturadas por completo.
+• Marque: corte, seta, caixa, caneta, destaque e texto. Você pode mover, alterar ou excluir cada marca.
+• Oculte o que ninguém deve ver. A parte oculta é realmente removida da cópia e do arquivo.
+• Copie com um clique ou salve como PNG, JPG ou PDF. O PDF tem páginas A4, cortadas sempre que possível entre duas linhas de texto.
+• Atalhos: Alt+Shift+1 para a página inteira, Alt+Shift+2 para a parte visível, Alt+Shift+3 para uma área. Você pode alterá-los.
+
+Privado desde o início: sem conta, sem envio, sem rastreamento, sem solicitações de rede. Suas imagens ficam no seu computador e são excluídas quando você fecha a guia delas.
+
+O Pagepic só vê a guia em que você está, e somente depois que você clica no ícone ou usa um atalho. Os navegadores não permitem capturar as próprias páginas, como as configurações e a loja de extensões.
