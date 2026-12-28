@@ -305,11 +305,31 @@ test("another tab is never photographed by mistake", async ({ context, openSite,
   await expect(again.locator("#status")).toHaveText(msg("errorChanged"));
 });
 
-test("a page the browser protects is explained", async ({ context, openPopup }) => {
+test("a page the browser protects gives its visible part and says why", async ({ context, pressIcon, take }) => {
   const site = await context.newPage();
   await site.goto("chrome://version/");
-  const popup = await openPopup(site);
-  for (const mode of ["full", "area"]) {
+  await pressIcon(site);
+  const { editor } = await take(site, "full");
+  await expect(editor.locator("#note")).toHaveText(msg("noteProtected"));
+  await expect(editor.locator('button[data-tool="crop"]')).toHaveAttribute("aria-pressed", "false");
+  const { width, height } = await readPicture(editor, (await save(editor, "png")).bytes, []);
+  expect(width).toBeGreaterThan(300);
+  expect(height).toBeGreaterThan(200);
+  await editor.close();
+
+  // Nothing can be drawn on such a page: the box waits in the editor.
+  const { editor: cutting } = await take(site, "area");
+  await expect(cutting.locator('button[data-tool="crop"]')).toHaveAttribute("aria-pressed", "true");
+  await expect(cutting.locator("#cropper")).toBeVisible();
+  await expect(cutting.locator("#hint")).toHaveText(msg("hintCrop"));
+  await expect(cutting.locator("#note")).toBeHidden();
+});
+
+test("a page that cannot even be photographed as it is seen is explained", async ({ context, openPopup }) => {
+  const site = await context.newPage();
+  await site.goto("chrome://version/");
+  const popup = await openPopup(site); // without a press on the icon the browser keeps this page closed
+  for (const mode of ["full", "area", "visible"]) {
     await popup.evaluate((name) => document.querySelector(`[data-mode="${name}"]`).click(), mode);
     await expect(popup.locator("#status")).toHaveText(msg("errorRestricted"));
     await expect(popup.locator(`[data-mode="${mode}"]`)).toBeEnabled();

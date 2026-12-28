@@ -221,6 +221,9 @@
   "noteTruncated": {
     "message": "This page is very long. The picture shows its first part."
   },
+  "noteProtected": {
+    "message": "The browser protects this page, so the picture shows only the part you see."
+  },
   "noteReduced": {
     "message": "This page is very long, so PNG and JPG are smaller than on your screen. PDF keeps everything sharp."
   }

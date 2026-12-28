@@ -355,7 +355,7 @@ test("no word of the tools is broken in two, in any language", async ({ openSite
   expect(LOCALES.length).toBe(12);
   const texts = Object.fromEntries(LOCALES.map((locale) => [locale, messagesOf(locale)]));
   // A word that does not fit proves that the measuring works.
-  texts.control = { ...texts.de, toolCrop: { message: "Zuschneiden" } };
+  texts.control = { ...texts.de, toolCrop: { message: "Donaudampfschifffahrt" } };
   const measure = () => editor.evaluate((all) => {
     const found = [];
     for (const [locale, words] of Object.entries(all)) {
@@ -374,7 +374,7 @@ test("no word of the tools is broken in two, in any language", async ({ openSite
     return found;
   }, texts);
   await makeRoom(editor);
-  expect(await measure(), "tools at the side").toEqual(["control Zuschneiden"]);
+  expect(await measure(), "tools at the side").toEqual(["control Donaudampfschifffahrt"]);
   await editor.setViewportSize({ width: 360, height: 640 });
   expect((await measure()).filter((word) => !word.startsWith("control")), "tools at the bottom of a narrow window").toEqual([]);
 });

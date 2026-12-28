@@ -221,6 +221,9 @@
   "noteTruncated": {
     "message": "페이지가 매우 길어서 이미지에는 앞부분만 있습니다."
   },
+  "noteProtected": {
+    "message": "브라우저가 이 페이지를 보호하고 있어 이미지에는 보이는 부분만 있습니다."
+  },
   "noteReduced": {
     "message": "페이지가 매우 길어서 PNG와 JPG는 화면보다 작습니다. PDF는 모두 선명하게 유지됩니다."
   }

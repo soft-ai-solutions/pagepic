@@ -221,6 +221,9 @@
   "noteTruncated": {
     "message": "Bu sayfa çok uzun. Görüntüde ilk kısmı var."
   },
+  "noteProtected": {
+    "message": "Tarayıcı bu sayfayı koruyor. Bu yüzden görüntüde yalnız ekranda görünen kısım var."
+  },
   "noteReduced": {
     "message": "Bu sayfa çok uzun, bu yüzden PNG ve JPG ekrandakinden küçük olur. PDF her şeyi net tutar."
   }

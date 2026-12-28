@@ -8,4 +8,4 @@ Pagepic bir web sayfasının görüntüsünü tek tıkla alır: yukarıdan aşa�
 
 Gizliliğiniz korunur: hesap yok, yükleme yok, takip yok, ağ isteği yok. Görüntüleriniz bilgisayarınızda kalır ve sekmelerini kapattığınızda silinir.
 
-Pagepic yalnız bulunduğunuz sekmeyi, o da simgesine ya da bir kısayola bastığınızda görür. Tarayıcılar ayarlar ve eklenti mağazası gibi kendi sayfalarının görüntüsünün alınmasına izin vermez.
+Pagepic yalnız bulunduğunuz sekmeyi, o da simgesine ya da bir kısayola bastığınızda görür. Tarayıcılar ayarlar ve eklenti mağazası gibi kendi sayfalarını korur: orada en fazla görünen kısmın görüntüsü alınabilir.

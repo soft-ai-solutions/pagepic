@@ -17,6 +17,7 @@ const listeners = {};
 const event = (name) => ({ addListener: (listener) => { listeners[name] = listener; } });
 let calls;
 let refuses;
+let isProtected; // closed to scripts, but the screen can be photographed
 let contentHeight;
 let hasPopup;
 let isZoomed;
@@ -56,7 +57,7 @@ globalThis.chrome = {
   },
   scripting: {
     executeScript: async ({ func, args = [] }) => {
-      if (refuses) {
+      if (refuses || isProtected) {
         throw new Error("Cannot access a chrome:// URL");
       }
       return [{ result: inPage.get(func)(...args) }];
@@ -109,6 +110,7 @@ describe("the background worker", () => {
     globalThis.indexedDB = createIndexedDb();
     calls = [];
     refuses = false;
+    isProtected = false;
     hasPopup = false;
     isZoomed = false;
     incognito = "split";
@@ -177,6 +179,30 @@ describe("the background worker", () => {
       assert.deepEqual(await send({ type: "start", mode, tabId: 7 }), { ok: false, error: "restricted" }, mode);
     }
     assert.equal((await send({ type: "state", tabId: 7 })).error, "", "told once, not again");
+  });
+
+  it("takes the visible part of a page that is closed to extensions, and says so", async () => {
+    isProtected = true;
+    assert.deepEqual(await send({ type: "start", mode: "full", tabId: 7 }), { ok: true });
+    const record = await stored();
+    assert.deepEqual([record.isProtected, record.wantsCrop, record.truncated, record.crop], [true, false, false, null]);
+    assert.deepEqual([record.picture.width, record.picture.height, record.picture.shots.length], [1000, 800, 1]);
+    assert.equal((await send({ type: "state", tabId: 7 })).running, null);
+    assert.equal(calls.filter(([name]) => name === "badge").at(-1)[1], "", "no failure on the icon");
+  });
+
+  it("lets the editor cut out the area of a page that cannot be drawn on", async () => {
+    isProtected = true;
+    assert.deepEqual(await send({ type: "start", mode: "area", tabId: 7 }), { ok: true });
+    const record = await stored();
+    assert.deepEqual([record.isProtected, record.wantsCrop, record.crop], [false, true, null]);
+    assert.equal(calls.filter(([name]) => name === "pick").length, 0);
+  });
+
+  it("an ordinary picture carries neither note nor open box", async () => {
+    await send({ type: "start", mode: "visible", tabId: 7 });
+    const record = await stored();
+    assert.deepEqual([record.isProtected, record.wantsCrop], [false, false]);
   });
 
   it("a shortcut works without the small window, and opens it to explain a failure", async () => {

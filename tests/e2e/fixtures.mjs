@@ -61,6 +61,7 @@ export const test = base.extend({
         `--lang=${locale}`,
         `--force-device-scale-factor=${scale}`,
         "--window-size=800,687",
+        "--enable-unsafe-extension-debugging", // for pressIcon
         // Fake *.test sites must never reach a real DNS server or network.
         "--host-resolver-rules=MAP *.test ~NOTFOUND",
       ],
@@ -120,6 +121,18 @@ export const test = base.extend({
       await popup.goto(`chrome-extension://${extensionId}/popup.html`);
       await site.bringToFront();
       return popup;
+    });
+  },
+
+  /** A real press on the icon: the browser gives the extension this one tab, as it does for people. */
+  pressIcon: async ({ context, extensionId }, use) => {
+    await use(async (site) => {
+      await site.bringToFront();
+      const browser = await context.browser().newBrowserCDPSession();
+      const { targetInfos } = await browser.send("Target.getTargets", { filter: [{ type: "tab" }] });
+      const { targetId } = targetInfos.find(({ url }) => url === site.url());
+      await browser.send("Extensions.triggerAction", { id: extensionId, targetId });
+      await browser.detach();
     });
   },
 

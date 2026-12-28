@@ -23,7 +23,7 @@ Keyboard: `Alt+Shift+P` opens Pagepic, `Alt+Shift+1` takes the whole page, `Alt+
 
 ## Limits worth knowing
 
-- Browsers do not let any extension photograph their own pages (settings, extension stores, new tab). Pagepic says so instead of failing silently.
+- Browsers close some pages to every extension: their own settings and the extension stores. There Pagepic takes the part you see, and the editor tells you why it is not the whole page.
 - A page longer than 60,000 pixels is photographed up to that point, and the editor tells you.
 - Very long pages are made smaller in PNG and JPG because browsers limit the size of one picture. PDF keeps them sharp.
 - Stay on the tab until the picture is ready: the browser can only photograph the tab in front.

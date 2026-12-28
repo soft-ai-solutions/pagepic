@@ -8,4 +8,4 @@ Pagepic macht mit einem Klick ein Bild von einer Webseite: die ganze Seite von o
 
 Privat von Anfang an: kein Konto, kein Hochladen, kein Tracking, keine Netzwerkanfragen. Ihre Bilder bleiben auf Ihrem Computer und werden gelöscht, wenn Sie ihren Tab schließen.
 
-Pagepic sieht nur den Tab, in dem Sie gerade sind, und nur, nachdem Sie auf das Symbol geklickt oder ein Tastenkürzel gedrückt haben. Browser erlauben keine Bilder ihrer eigenen Seiten, etwa der Einstellungen oder des Erweiterungs-Stores.
+Pagepic sieht nur den Tab, in dem Sie gerade sind, und nur, nachdem Sie auf das Symbol geklickt oder ein Tastenkürzel gedrückt haben. Browser schützen ihre eigenen Seiten, etwa die Einstellungen und den Erweiterungs-Store: Dort ist höchstens ein Bild des sichtbaren Teils möglich.

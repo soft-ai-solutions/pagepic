@@ -238,7 +238,7 @@ async function captureOnce({
       args,
     });
     if (injection?.error) {
-      throw injection.error;
+      throw new CaptureError("failed", injection.error); // Firefox: an error inside the page
     }
     return injection?.result ?? null;
   };
@@ -253,7 +253,7 @@ async function captureOnce({
   try {
     page = await run(pagePrepare, idleMs);
   } catch (error) {
-    throw new CaptureError("restricted", error);
+    throw error instanceof CaptureError ? error : new CaptureError("restricted", error);
   }
   if (page?.isZoomed) {
     await run(pageRestore).catch(() => {});

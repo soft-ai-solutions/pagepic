@@ -221,6 +221,9 @@
   "noteTruncated": {
     "message": "页面很长，截图只包含前面的部分。"
   },
+  "noteProtected": {
+    "message": "浏览器保护此页面，因此截图只包含可见部分。"
+  },
   "noteReduced": {
     "message": "页面很长，因此 PNG 和 JPG 比屏幕上小。PDF 会保持全部清晰。"
   }

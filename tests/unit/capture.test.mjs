@@ -372,7 +372,7 @@ describe("captureFullPage", () => {
     // Firefox reports an error inside the page as a value.
     const failing = fakeBrowser();
     failing.scripting.executeScript = async () => [{ error: new Error("page") }];
-    await rejectsWith(captureFullPage(failing), "restricted");
+    await rejectsWith(captureFullPage(failing), "failed");
 
     const empty = fakeBrowser({ area: { left: 0, top: 0, width: 0, height: 0 } });
     await rejectsWith(captureFullPage(empty), "failed");

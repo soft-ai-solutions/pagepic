@@ -35,7 +35,7 @@ Take a picture of the web page the user is on, mark it up, and copy or save it.
 
 ## Data usage (Chrome Web Store privacy tab)
 
-- Data collected: **none of the listed types**. Tick no boxes.
+- Data types: tick **Website content** only (the picture of the page, handled on the device). The official [user data FAQ](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq) (item 3) asks for this even when data never leaves the device.
 - Certify all three statements (not sold, not used for unrelated purposes, not used for creditworthiness).
 - Privacy policy URL: `https://github.com/soft-ai-solutions/pagepic/blob/main/PRIVACY.md`
 

@@ -8,4 +8,4 @@ Pagepic capture une page web en un clic : la page entière de haut en bas, la pa
 
 Privé par conception : pas de compte, pas d’envoi, pas de suivi, aucune requête réseau. Vos images restent sur votre ordinateur et sont supprimées quand vous fermez leur onglet.
 
-Pagepic ne voit que l’onglet où vous êtes, et seulement après un clic sur son icône ou un raccourci. Les navigateurs n’autorisent pas la capture de leurs propres pages, comme les réglages ou la boutique d’extensions.
+Pagepic ne voit que l’onglet où vous êtes, et seulement après un clic sur son icône ou un raccourci. Les navigateurs protègent leurs propres pages, comme les réglages ou la boutique d’extensions : on peut y capturer tout au plus la partie visible.
