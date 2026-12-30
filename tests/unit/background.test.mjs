@@ -21,6 +21,7 @@ let isProtected; // closed to scripts, but the screen can be photographed
 let contentHeight;
 let hasPopup;
 let isZoomed;
+let badgeText; // what an earlier worker left on the icon
 let incognito; // the manifest says "split" in Chromium, nothing in Firefox
 let openTabs;
 const tooltips = new Map();
@@ -40,6 +41,7 @@ globalThis.chrome = {
   action: {
     setBadgeBackgroundColor: async () => {},
     setBadgeText: async ({ tabId, text }) => { calls.push(["badge", text, tabId]); },
+    getBadgeText: async () => badgeText,
     setTitle: async ({ tabId, title }) => { tooltips.set(tabId, title); },
     getTitle: async ({ tabId }) => tooltips.get(tabId) ?? "extName",
     openPopup: async () => {
@@ -113,6 +115,7 @@ describe("the background worker", () => {
     isProtected = false;
     hasPopup = false;
     isZoomed = false;
+    badgeText = "";
     incognito = "split";
     openTabs = [];
     tooltips.clear();
@@ -140,6 +143,43 @@ describe("the background worker", () => {
     assert.ok(answers.every(({ ok }) => ok));
     await until(async () => (await send({ type: "state", tabId: 7 })).running === null);
     assert.equal(calls.filter(([name]) => name === "open").length, 1);
+  });
+
+  it("takes one picture of the visible part and of a protected page too, however fast the presses come", async () => {
+    for (const [mode, closed] of [["visible", false], ["full", true]]) {
+      calls = [];
+      isProtected = closed;
+      await Promise.all([1, 2].map(() => send({ type: "start", mode, tabId: 7 })));
+      assert.equal(calls.filter(([name]) => name === "open").length, 1, mode);
+      await send({ type: "start", mode, tabId: 7 });
+      assert.equal(calls.filter(([name]) => name === "open").length, 2, "a later press counts again");
+    }
+  });
+
+  it("keeps no picture when its tab cannot be opened", async () => {
+    const { tabs } = globalThis.chrome;
+    const { create, get } = tabs;
+    tabs.create = async (options) => {
+      calls.push(["open", options]);
+      throw new Error("No tab with id: 7.");
+    };
+    try {
+      assert.deepEqual(await send({ type: "start", mode: "visible", tabId: 7 }), { ok: false, error: "failed" });
+      assert.equal(await stored(), undefined);
+      incognito = undefined;
+      calls = [];
+      tabs.get = async () => ({ ...TAB, incognito: true });
+      await send({ type: "start", mode: "visible", tabId: 7 });
+      assert.equal(await send({ type: "picture", id: opened().url.split("#")[1] }), null, "a private one neither");
+    } finally {
+      Object.assign(tabs, { create, get });
+    }
+  });
+
+  it("takes the progress of a stopped worker off the icon", async () => {
+    badgeText = "40%";
+    await send({ type: "state", tabId: 7 }); // nothing runs: a new worker knows of no picture
+    assert.deepEqual(calls, [["badge", "", 7]]);
   });
 
   it("cancels quietly", async () => {

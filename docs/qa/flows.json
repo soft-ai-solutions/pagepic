@@ -1,0 +1,21 @@
+{
+  "url": "chrome-extension://pagepic/popup.html",
+  "start": "node scripts/build.mjs --e2e, then load dist/e2e-chromium (tests/e2e/fixtures.mjs)",
+  "people": [
+    { "id": "kullanici", "is": "Derya, 34, bir dükkân sayfasını arkadaşına resim olarak göndermek istiyor.", "device": "desktop", "lang": "tr-TR" }
+  ],
+  "flows": [
+    {
+      "id": "butun-sayfa",
+      "goal": "Uzun bir sayfanın bütününü tek resimde almak",
+      "risk": "high",
+      "who": ["kullanici"],
+      "topics": ["media", "nav"],
+      "steps": ["Uzun bir dükkân sayfası açarım", "küçük pencereden bütün sayfayı seçerim", "resme bakarım", "görünen kısma hızlıca iki kez basarım"],
+      "expect": "Bütün fotoğraflar resimde, çubuklar bir kez görünür, iki basış tek resim açar",
+      "covers": ["src/**"]
+    }
+  ],
+  "shared": {},
+  "ignore": {}
+}

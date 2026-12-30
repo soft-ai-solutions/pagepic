@@ -79,13 +79,58 @@ export function pagePrepare(idleMs) {
     }
   }
 
-  function containsScroller(element) {
-    for (let node = inner; node; node = node.parentNode || node.host) {
-      if (node === element) {
+  const above = (node) => node.assignedSlot || node.parentNode || node.host;
+
+  function contains(outer, element) {
+    for (let node = element; node; node = above(node)) {
+      if (node === outer) {
         return true;
       }
     }
     return false;
+  }
+
+  // Inside a transformed or filtered element, "fixed" means fixed to that
+  // element: such a bar scrolls with the page like everything around it.
+  function scrollsAlong(element) {
+    for (let node = above(element); node && node !== document.documentElement; node = above(node)) {
+      if (!node.style || contains(node, inner)) {
+        continue;
+      }
+      const { transform, translate, rotate, scale, perspective, filter, willChange } = getComputedStyle(node);
+      if (
+        [transform, translate, rotate, scale, perspective, filter].some((value) => value !== "none") ||
+        /transform|perspective|filter/.test(willChange)
+      ) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  // Only the box itself is taken from the later pictures: what lies beside it
+  // cannot be repeated.
+  function isBesideScroller(box) {
+    if (!inner) {
+      return false;
+    }
+    const { left, top, right, bottom } = inner.getBoundingClientRect();
+    return box.right <= left + 1 || box.left >= right - 1 || box.bottom <= top + 1 || box.top >= bottom - 1;
+  }
+
+  /** Stays on the screen while the page, or the box inside it, scrolls. */
+  function isFloating(element, position) {
+    if (position === "fixed") {
+      return !contains(element, inner) && !scrollsAlong(element);
+    }
+    // Laid over a scrolling box, from the element around both.
+    return (
+      position === "absolute" &&
+      Boolean(inner) &&
+      !contains(element, inner) &&
+      !contains(inner, element) &&
+      contains(element.offsetParent, inner)
+    );
   }
 
   // Bars that stay on screen would be repeated in every picture. Sticky ones
@@ -97,22 +142,25 @@ export function pagePrepare(idleMs) {
       }
       const position = getComputedStyle(element).position;
       if (position === "sticky") {
-        if (!inner || inner.contains(element)) {
+        if (!inner || contains(inner, element)) {
           setStyle(element, "position", "relative");
-          for (const side of ["top", "right", "bottom", "left"]) {
+          // All four at once when they were written so: with a variable in it, "inset"
+          // cannot be put back side by side.
+          const isInset = element.style.getPropertyValue("inset") !== "";
+          for (const side of isInset ? ["inset"] : ["top", "right", "bottom", "left"]) {
             setStyle(element, side, "auto");
           }
         }
         continue;
       }
-      if (position !== "fixed" || containsScroller(element)) {
+      if (!isFloating(element, position)) {
         continue;
       }
       const box = element.getBoundingClientRect();
       const isBackdrop =
         box.width >= innerWidth * 0.9 && box.height >= innerHeight * 0.9;
       const atBottom = box.top + box.height / 2 > innerHeight / 2;
-      if (isBackdrop || (atBottom ? isLast : isFirst)) {
+      if (isBackdrop || isBesideScroller(box) || (atBottom ? isLast : isFirst)) {
         resetStyle(element, "opacity");
       } else {
         setStyle(element, "transition", "none");
@@ -121,6 +169,33 @@ export function pagePrepare(idleMs) {
     }
   }
 
+  // Pictures that load only when they come into view need a moment. Each one is
+  // waited for once, so one that never arrives does not stop every step.
+  const awaited = new WeakSet();
+  async function waitForPictures() {
+    const loading = [];
+    for (const element of everyElement(document)) {
+      if (element.localName !== "img" || element.complete || awaited.has(element)) {
+        continue;
+      }
+      const box = element.getBoundingClientRect();
+      const isShown = element.getClientRects().length > 0;
+      if (isShown && box.bottom >= 0 && box.top <= innerHeight && box.right >= 0 && box.left <= innerWidth) {
+        awaited.add(element);
+        loading.push(
+          new Promise((done) => {
+            element.addEventListener("load", done, { once: true });
+            element.addEventListener("error", done, { once: true });
+          }),
+        );
+      }
+    }
+    if (loading.length > 0) {
+      await Promise.race([Promise.all(loading), new Promise((done) => setTimeout(done, 3_000))]);
+    }
+  }
+
+  const pixelRatio = devicePixelRatio;
   let timer;
   const state = {
     restore() {
@@ -148,6 +223,8 @@ export function pagePrepare(idleMs) {
         viewHeight: scroller.clientHeight,
         // Enlarged with two fingers, the screen shows only a part of the page.
         isZoomed: (globalThis.visualViewport?.scale ?? 1) > 1.01,
+        // The zoom of the browser was changed: earlier pictures no longer fit.
+        isRescaled: devicePixelRatio !== pixelRatio,
       };
     },
     async show(top, isFirst, isLast) {
@@ -164,6 +241,7 @@ export function pagePrepare(idleMs) {
           new Promise((done) => setTimeout(done, 300)),
         ]);
       await painted();
+      await waitForPictures();
       // A header can turn "fixed" because of the scroll itself.
       arrangeFloating(isFirst, isLast);
       await painted();
@@ -175,6 +253,13 @@ export function pagePrepare(idleMs) {
   try {
     setStyle(scroller, "scroll-snap-type", "none");
     state.keepAlive();
+    // The end of a box that hangs over the edge of the window could never be seen.
+    const innerBox = inner?.getBoundingClientRect();
+    if (innerBox && innerBox.bottom > innerHeight + 1) {
+      setStyle(inner, "box-sizing", "border-box");
+      setStyle(inner, "min-height", "0");
+      setStyle(inner, "max-height", `${innerHeight - innerBox.top}px`);
+    }
 
     const paint = (element) =>
       element ? getComputedStyle(element).backgroundColor : "";

@@ -76,6 +76,122 @@ test("an app that scrolls inside a box is photographed with its frame around it"
   expect(content).toEqual(rows.map((y) => `${Math.floor((y - 60) / 100)},100,200`));
 });
 
+test("a box that hangs over the edge of the window is photographed to its end", async ({ openSite, take }) => {
+  const site = await openSite(
+    page("header{height:60px;background:rgb(255,0,0)}#bands{height:100vh;overflow:auto}", `<body data-bands="12"><header></header><main id="bands"></main>`, BANDS),
+  );
+  const before = await site.evaluate(() => document.documentElement.outerHTML);
+  const { editor } = await take(site, "full");
+  const rows = Array.from({ length: 12 }, (_, n) => 60 + n * 100 + 95);
+  const picture = await readPicture(editor, (await save(editor, "png")).bytes, [[400, 30]]);
+  expect(picture.height).toBe(60 + 1200);
+  const { colors } = await readPicture(editor, (await save(editor, "png")).bytes, rows.map((y) => [400, y]));
+  expect(colors).toEqual(rows.map((_, n) => `${n},100,200`));
+  expect(await site.evaluate(() => document.documentElement.outerHTML)).toBe(before);
+});
+
+test("what lies over or beside a scrolling box is in the picture once", async ({ openSite, take }) => {
+  const site = await openSite(
+    page(
+      `body{height:100vh;overflow:hidden;position:relative}
+       header{height:60px;background:rgb(255,0,0)}
+       aside{position:fixed;top:60px;left:0;bottom:0;width:200px;background:rgb(0,0,255)}
+       #bands{margin-left:200px;height:calc(100vh - 60px);overflow:auto}
+       #say{position:absolute;left:200px;right:0;bottom:0;height:30px;background:rgb(0,255,0)}`,
+      `<body data-bands="15"><header></header><aside></aside><main id="bands"></main><div id="say"></div>`,
+      `${BANDS}
+      const part = document.createElement("div");
+      part.style.display = "contents";
+      part.attachShadow({ mode: "open" }).innerHTML = "<div style='position:sticky;top:0;height:40px;background:rgb(255,255,0)'></div>";
+      document.querySelector("#bands").prepend(part);`,
+    ),
+  );
+  const { editor } = await take(site, "full");
+  const height = 60 + 40 + 1500;
+  const rows = Array.from({ length: (height - 130) / 10 - 1 }, (_, index) => 105 + index * 10);
+  const picture = await readPicture(editor, (await save(editor, "png")).bytes, [
+    [100, 65], [100, 595], [400, 80], [400, height - 5], ...rows.map((y) => [400, y]),
+  ]);
+  expect(picture.height).toBe(height);
+  const [side, sideEnd, sticky, say, ...content] = picture.colors;
+  expect([side, sideEnd], "a fixed side bar below the header").toEqual(["0,0,255", "0,0,255"]);
+  expect(sticky, "a sticky bar inside a component").toBe("255,255,0");
+  expect(say, "a bar laid over the end of the box").toBe("0,255,0");
+  expect(content).toEqual(rows.map((y) => `${Math.floor((y - 100) / 100)},100,200`));
+});
+
+test("a bar that is fixed to a moved element stays where the page has it", async ({ openSite, take }) => {
+  const site = await openSite(
+    page(
+      "section{transform:translateX(0)}section div:first-child{position:fixed;top:1250px;left:0;right:0;height:50px;background:rgb(255,0,0)}",
+      `<body data-bands="20"><section id="bands"><div></div></section>`,
+      BANDS,
+    ),
+  );
+  const { editor } = await take(site, "full");
+  const picture = await readPicture(editor, (await save(editor, "png")).bytes, [[400, 1240], [400, 1255], [400, 1295], [400, 1310]]);
+  expect(picture.colors).toEqual(["12,100,200", "255,0,0", "255,0,0", "13,100,200"]);
+});
+
+test("pictures of the page that load slowly are waited for, and nothing is shifted", async ({ context, openSite, take }) => {
+  await context.route("https://slow.test/**", async (route) => {
+    await new Promise((done) => setTimeout(done, 1_200));
+    await route.fulfill({
+      contentType: "image/svg+xml",
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300"><rect width="800" height="300" fill="rgb(1,2,3)"/></svg>',
+    });
+  });
+  // The usual script for lazy pictures: the address is set when the place comes into view.
+  const site = await openSite(
+    page(
+      "img{display:block;width:100%;min-height:1px}",
+      `<body data-bands="8"><div id="bands"></div><img><div id="rest"></div>`,
+      `${BANDS}
+      document.querySelector("#bands").id = "";
+      document.querySelector("#rest").id = "bands";
+      document.body.dataset.bands = 20;
+      ${BANDS}
+      const image = document.querySelector("img");
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && !image.src) {
+          image.src = "https://slow.test/a.svg";
+        }
+      }).observe(image);`,
+    ),
+  );
+  const width = await site.evaluate(() => document.documentElement.clientWidth);
+  const { editor } = await take(site, "full");
+  const drawn = Math.round((width * 300) / 800);
+  const rows = Array.from({ length: 20 }, (_, n) => 800 + drawn + n * 100 + 50);
+  const picture = await readPicture(editor, (await save(editor, "png")).bytes, [[400, 750], [400, 810], [400, 790 + drawn], ...rows.map((y) => [400, y])]);
+  expect(picture.height).toBe(800 + drawn + 2000);
+  expect(picture.colors).toEqual(["7,100,200", "1,2,3", "1,2,3", ...rows.map((_, n) => `${n},100,200`)]);
+});
+
+test("a page whose zoom changes meanwhile is photographed again from the start", async ({ context, openSite, take }) => {
+  const site = await openSite(page("", `<body data-bands="20">`, BANDS));
+  const { editor } = await take(site, "full", async () => {
+    await expect.poll(() => site.evaluate(() => scrollY), { timeout: 20_000 }).toBeGreaterThan(500);
+    await context.serviceWorkers()[0].evaluate(async () => {
+      const [tab] = await chrome.tabs.query({ url: "https://capture.test/*" });
+      await chrome.tabs.setZoom(tab.id, 1.25);
+    });
+  });
+  const rows = Array.from({ length: 20 }, (_, n) => n * 125 + 60);
+  const picture = await readPicture(editor, (await save(editor, "png")).bytes, rows.map((y) => [400, y]));
+  expect(picture.height).toBe(2500);
+  expect(picture.colors).toEqual(rows.map((_, n) => `${n},100,200`));
+});
+
+test("a sticky bar placed with a variable keeps its place on the page", async ({ openSite, take }) => {
+  const site = await openSite(
+    page("nav{position:sticky;height:30px;background:rgb(255,255,0)}", `<body data-bands="9"><nav style="inset: var(--place, 0px auto auto);"></nav>`, BANDS),
+  );
+  const before = await site.evaluate(() => document.documentElement.outerHTML);
+  await take(site, "full");
+  expect(await site.evaluate(() => document.documentElement.outerHTML)).toBe(before);
+});
+
 test("content that is only added while scrolling is in the picture", async ({ openSite, take }) => {
   const site = await openSite(
     page(

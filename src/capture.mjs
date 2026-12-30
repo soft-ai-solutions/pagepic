@@ -333,6 +333,9 @@ async function captureOnce({
       if (view.isZoomed) {
         throw new CaptureError("zoomed");
       }
+      if (view.isRescaled) {
+        throw interrupted(page);
+      }
       contentHeight = view.contentHeight;
       if (isLast && endOf(contentHeight) > next) {
         continue; // it grew while loading, so this is not the last part

@@ -41,7 +41,7 @@ export const putPicture = (picture) => use(PICTURES, "readwrite", (store) => sto
 export const getPicture = (id) => use(PICTURES, "readonly", (store) => store.get(id));
 const stopWaiting = (id) => use(WAITING, "readwrite", (store) => store.delete(id));
 
-async function deletePicture(id) {
+export async function deletePicture(id) {
   await use(PICTURES, "readwrite", (store) => store.delete(id));
   await stopWaiting(id);
 }

@@ -15,6 +15,7 @@ import { ERRORS } from "./errors.mjs";
 import {
   cleanShelf,
   createPictureId,
+  deletePicture,
   forgetAllTabs,
   forgetTab,
   getPicture,
@@ -39,6 +40,8 @@ const CLEAN_EVERY_MS = 60 * 60 * 1000;
 
 // One picture at a time: { tabId, progress, abort } while a page is photographed.
 let running = null;
+// Tabs where a picture is being started. Of two quick presses the second is dropped.
+const starting = new Set();
 
 // Chromium runs a second copy of the extension for private windows, with a
 // database in memory. Firefox runs one for both kinds: there a private picture
@@ -105,12 +108,20 @@ async function openEditor(tab, { picture, crop = null, truncated = false, isProt
   } else {
     await putPicture(record);
   }
-  const opened = await tabs.create({
-    url: `${EDITOR}#${id}`,
-    windowId: tab.windowId,
-    index: tab.index + 1,
-    openerTabId: tab.id,
-  });
+  let opened;
+  try {
+    opened = await tabs.create({
+      url: `${EDITOR}#${id}`,
+      windowId: tab.windowId,
+      index: tab.index + 1,
+      openerTabId: tab.id,
+    });
+  } catch (error) {
+    // The page was closed meanwhile: no tab will ever show this picture.
+    held.delete(id);
+    await deletePicture(id);
+    throw error;
+  }
   if (held.has(id)) {
     held.get(id).tabId = opened.id;
   } else {
@@ -173,9 +184,18 @@ async function photographProtected(tab, error, how) {
 }
 
 async function start(mode, tab) {
-  if (running) {
+  if (running || starting.has(tab.id)) {
     return;
   }
+  starting.add(tab.id);
+  try {
+    await begin(mode, tab);
+  } finally {
+    starting.delete(tab.id);
+  }
+}
+
+async function begin(mode, tab) {
   void clearError(tab.id); // not awaited: a second press must find `running` set
   if (mode === "full") {
     await photographPage(tab).catch((error) => photographProtected(tab, error, { isProtected: true }));
@@ -217,6 +237,10 @@ const answers = {
   },
   async state({ tabId }) {
     const error = await takeError(tabId);
+    // A worker that was stopped in the middle left its last progress on the icon.
+    if (!running && (await action.getBadgeText({ tabId })).endsWith("%")) {
+      await badge(tabId, "");
+    }
     return { running: running && { tabId: running.tabId, progress: running.progress }, error };
   },
   cancel() {
