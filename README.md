@@ -30,6 +30,10 @@ Keyboard: `Alt+Shift+P` opens Pagepic, `Alt+Shift+1` takes the whole page, `Alt+
 
 ## Install
 
+- **Chrome, Brave and other Chromium browsers:** [Chrome Web Store](https://chromewebstore.google.com/detail/dmoooikanaaakelmcfbkgmnghjoliipp)
+- **Edge:** [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dcpampabimaaflpkfjegkgmnlknfijha)
+- **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/pagepic-full-page-screenshot/)
+
 ### From a release
 
 1. Download the ZIP for your browser from the [Releases](../../releases) page.

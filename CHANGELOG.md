@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1] - 2027-01-01
+
+- A whole page waits for pictures that are still loading, at most three seconds for each step.
+- In apps that scroll inside a box, side bars stay in the picture and bars that lie over the box appear once.
+- Boxes inside web components, and boxes higher than the window, are photographed completely.
+- Two quick presses open one picture, not two.
+- If the zoom of the browser changes while a page is photographed, the picture is started again instead of joining parts that do not fit.
+- A picture whose page was closed before the editor opened is deleted at once, and an old progress number leaves the icon.
+
 ## [1.0.0] - 2026-12-27
 
 First version.

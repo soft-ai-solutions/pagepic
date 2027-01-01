@@ -30,6 +30,12 @@ Klavye: `Alt+Shift+P` Pagepic'i açar, `Alt+Shift+1` tüm sayfayı, `Alt+Shift+2
 
 ## Kurulum
 
+- **Chrome, Brave ve diğer Chromium tarayıcılar:** [Chrome Web Mağazası](https://chromewebstore.google.com/detail/dmoooikanaaakelmcfbkgmnghjoliipp)
+- **Edge:** [Edge Eklentileri](https://microsoftedge.microsoft.com/addons/detail/dcpampabimaaflpkfjegkgmnlknfijha)
+- **Firefox:** [Firefox Eklentileri](https://addons.mozilla.org/firefox/addon/pagepic-full-page-screenshot/)
+
+Mağaza kullanmadan:
+
 1. [Releases](../../releases) sayfasından tarayıcınıza uygun ZIP dosyasını indirin.
 2. **Chrome / Edge / Brave:** `pagepic-chromium-<sürüm>.zip` dosyasını açın, `chrome://extensions` sayfasında **Geliştirici modu**nu açın, **Paketlenmemiş öğe yükle** düğmesine basıp açtığınız klasörü seçin.
 3. **Firefox:** `about:debugging#/runtime/this-firefox` sayfasında **Geçici eklenti yükle** düğmesine basın ve `pagepic-firefox-<sürüm>.zip` içindeki `manifest.json` dosyasını seçin. Firefox geçici eklentileri yeniden başlayınca kaldırır.
