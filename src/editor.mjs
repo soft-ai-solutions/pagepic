@@ -1,7 +1,7 @@
 // The picture in its own tab: look, cut, mark up, copy, save.
 import { pictureName } from "./capture.mjs";
 import { flashButton } from "./feedback.mjs";
-import { localizeDocument, t } from "./i18n.mjs";
+import { loadWords, localizeDocument, t } from "./i18n.mjs";
 import {
   COLORS,
   FONT,
@@ -79,6 +79,7 @@ let gesture = null;
 let textField = null;
 let lastPress = { mark: null, time: 0 };
 
+await loadWords();
 localizeDocument(document);
 
 // ---------- small helpers ----------

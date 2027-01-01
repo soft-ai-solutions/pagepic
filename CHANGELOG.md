@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2] - 2027-01-01
+
+- Right after installing or updating, Chrome, Edge and Brave can lose the texts of an extension until they are restarted. Pagepic then showed internal names such as "modeFull" instead of sentences. It now reads its own language files in that case, in every language.
+
 ## [1.0.1] - 2027-01-01
 
 - A whole page waits for pictures that are still loading, at most three seconds for each step.

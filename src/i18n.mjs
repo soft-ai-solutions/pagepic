@@ -23,12 +23,53 @@ function lookup(key, substitutions) {
   }
 }
 
-function toSubstitutions(values) {
-  return values.map((value) => String(value));
+// The browser answers every question about words from one table. Chromium (seen in 159 and 160, so Chrome, Edge and
+// Brave too) keeps an empty table for as long as the process lives when it was asked while the extension was being
+// installed or updated (extensions/renderer/shared_l10n_map.cc). Then the same files are read from the package.
+export const LOCALES = ["ar", "de", "en", "es", "fr", "it", "ja", "ko", "pt_BR", "ru", "tr", "zh_CN"];
+let own = null;
+let reading = null;
+
+// A working table always holds this entry, in every language.
+const hasBrowserWords = () => lookup("@@extension_id") !== "";
+
+async function readCatalog(locale) {
+  try {
+    const { runtime } = globalThis.browser ?? globalThis.chrome;
+    return await (await fetch(runtime.getURL(`_locales/${locale}/messages.json`))).json();
+  } catch {
+    return {};
+  }
 }
 
+/** To be awaited before the first word. It does nothing when the browser knows the words. */
+export async function loadWords() {
+  if (own || hasBrowserWords()) {
+    return;
+  }
+  reading ??= (async () => {
+    // The same order as the browser: English, over it the language, over it the language of the region.
+    const [language, region = ""] = (uiLocale() ?? "en").split(/[-_]/);
+    const wanted = new Set(["en", language, `${language}_${region.toUpperCase()}`]);
+    own = Object.assign({}, ...(await Promise.all([...wanted].filter((name) => LOCALES.includes(name)).map(readCatalog))));
+  })();
+  await reading;
+}
+
+function lookupOwn(key, values) {
+  if (!own) {
+    return "";
+  }
+  if (key === "@@bidi_dir") {
+    return uiLocale()?.startsWith("ar") ? "rtl" : "ltr";
+  }
+  return (own[key]?.message ?? "").replace(/\$(\d)/g, (_, place) => values[place - 1] ?? "");
+}
+
+/** The text in the language of the browser. Never the name of the key: nobody could read that. */
 export function t(key, ...values) {
-  return lookup(key, toSubstitutions(values)) || key;
+  const texts = values.map((value) => String(value));
+  return lookup(key, texts) || lookupOwn(key, texts);
 }
 
 // Fills static text: data-i18n (textContent), data-i18n-placeholder,

@@ -81,7 +81,9 @@ describe("wiring", () => {
       const source = read(`src/${file}`);
       assert.doesNotMatch(source, /innerHTML|outerHTML|insertAdjacentHTML|eval\(|new Function/, file);
       assert.doesNotMatch(source, /console\.|debugger/, file);
-      assert.doesNotMatch(source, /fetch\(|XMLHttpRequest|WebSocket|sendBeacon|EventSource/, `${file} talks to the network`);
+      // Only its own language files may be read, and only from the package (src/i18n.mjs).
+      const withoutOwnFiles = source.replace("fetch(runtime.getURL(`_locales/", "");
+      assert.doesNotMatch(withoutOwnFiles, /fetch\(|XMLHttpRequest|WebSocket|sendBeacon|EventSource/, `${file} talks to the network`);
       assert.doesNotMatch(source.replaceAll("http://www.w3.org/2000/svg", ""), /https?:\/\//, file);
     }
   });
@@ -101,7 +103,9 @@ describe("wiring", () => {
       const code = read(`src/${file}`).replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, "");
       assert.doesNotMatch(code, /\bdocument\.|\bwindow\.|localStorage|new Image/, file);
     }
-    assert.deepEqual(staticImports("background.mjs"), ["./capture.mjs", "./capture-page.mjs", "./errors.mjs", "./shelf.mjs"]);
+    // i18n.mjs is shared with the pages: there the document is only a parameter.
+    assert.doesNotMatch(read("src/i18n.mjs").replace("localizeDocument(root = document)", "").replace(/\/\/.*$/gm, ""), /\bdocument\.|\bwindow\./);
+    assert.deepEqual(staticImports("background.mjs"), ["./capture.mjs", "./capture-page.mjs", "./errors.mjs", "./i18n.mjs", "./shelf.mjs"]);
   });
 
   it("styles know dark mode, keyboard focus and reduced motion", () => {

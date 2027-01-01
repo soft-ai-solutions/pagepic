@@ -1,6 +1,6 @@
 // The small window: three choices, and the progress of a picture being taken.
 import { ERRORS } from "./errors.mjs";
-import { localizeDocument, t } from "./i18n.mjs";
+import { loadWords, localizeDocument, t } from "./i18n.mjs";
 
 const api = globalThis.browser ?? globalThis.chrome;
 const $ = (selector) => document.querySelector(selector);
@@ -13,6 +13,7 @@ const buttons = [...choices.querySelectorAll("button")];
 
 const COMMANDS = { "capture-full": "full", "capture-visible": "visible", "capture-area": "area" };
 
+await loadWords();
 localizeDocument(document);
 // The page waits for this tab only: ask once, before anything else happens.
 const currentTab = api.tabs

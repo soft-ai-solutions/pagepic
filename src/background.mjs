@@ -12,6 +12,7 @@ import {
 } from "./capture.mjs";
 import { pageClosePicker, pagePickArea } from "./capture-page.mjs";
 import { ERRORS } from "./errors.mjs";
+import { loadWords, t } from "./i18n.mjs";
 import {
   cleanShelf,
   createPictureId,
@@ -24,7 +25,7 @@ import {
 } from "./shelf.mjs";
 
 const api = globalThis.browser ?? globalThis.chrome;
-const { action, commands, i18n, runtime, scripting, tabs, windows } = api;
+const { action, commands, runtime, scripting, tabs, windows } = api;
 
 const COMMANDS = {
   "capture-full": "full",
@@ -65,7 +66,8 @@ async function badge(tabId, text) {
 // it, the browser keeps it while this worker sleeps, and it goes with the page.
 async function setTooltip(tabId, key) {
   try {
-    await action.setTitle({ tabId, title: i18n.getMessage(key) });
+    await loadWords();
+    await action.setTitle({ tabId, title: t(key) });
   } catch {
     // The tab is gone.
   }
@@ -82,7 +84,8 @@ function clearError(tabId) {
 /** Tells the failure of this tab once. */
 async function takeError(tabId) {
   const tooltip = await Promise.resolve(action.getTitle({ tabId })).catch(() => "");
-  const code = Object.keys(ERRORS).find((name) => i18n.getMessage(ERRORS[name]) === tooltip);
+  await loadWords();
+  const code = Object.keys(ERRORS).find((name) => t(ERRORS[name]) === tooltip);
   if (code) {
     await clearError(tabId);
   }
@@ -205,11 +208,12 @@ async function begin(mode, tab) {
     await scripting.executeScript({ target: { tabId: tab.id }, func: pageClosePicker }).catch(() => {});
     await openEditor(tab, { picture: await photographScreen(tab) });
   } else {
+    await loadWords();
     await scripting
       .executeScript({
         target: { tabId: tab.id },
         func: pagePickArea,
-        args: [{ hint: i18n.getMessage("areaHint"), dir: i18n.getMessage("@@bidi_dir") }],
+        args: [{ hint: t("areaHint"), dir: t("@@bidi_dir") }],
       })
       .catch((error) => photographProtected(tab, new CaptureError("restricted", error), { wantsCrop: true }));
   }
